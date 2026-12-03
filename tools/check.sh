@@ -10,6 +10,7 @@ chk "위험 코드" grep -rnIE "eval\(|new Function|document\.write" $A
 chk "http 주소" sh -c "grep -rnoIE 'http://[^\"'\'' )]+' $A | grep -v 'www.w3.org/'"
 chk "외부 스크립트" grep -rnIE "<script[^>]+src=\"https?:" $A
 chk "CSP" sh -c "grep -q \"Content-Security-Policy\" $A/index.html || echo 'index.html CSP 없음'"
+chk "CSP 인라인 막기" sh -c "grep -o \"script-src[^;]*\" $A/index.html | grep -q unsafe-inline && echo 'script-src에 unsafe-inline 있음'; python3 tools/csphash.py --check >/dev/null || echo 'CSP 해시 안 맞음: python3 tools/csphash.py'"
 chk "debuggable" grep -n "android:debuggable=\"true\"" $M
 chk "cleartext 차단" sh -c "grep -q 'usesCleartextTraffic=\"false\"' $M || grep -rq 'cleartextTrafficPermitted=\"false\"' android/res/xml || echo 'usesCleartextTraffic=false 없음'"
 chk "allowBackup" sh -c "grep -q 'allowBackup=\"false\"' $M || echo 'allowBackup=false 없음'"
