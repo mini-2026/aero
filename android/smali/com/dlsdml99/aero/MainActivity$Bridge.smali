@@ -765,6 +765,20 @@
     .annotation runtime Landroid/webkit/JavascriptInterface;
     .end annotation
 
+    if-eqz p1, :pkg_ok
+
+    const-string v0, "com\\.(kakao\\.taxi|ubercab|grabtaxi\\.passenger|sdu\\.didi\\.psnger|dena\\.automotive\\.taxibell)"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :pkg_ok
+
+    const/4 p1, 0x0
+
+    :pkg_ok
+
     iget-object v0, p0, Lcom/dlsdml99/aero/MainActivity$Bridge;->this$0:Lcom/dlsdml99/aero/MainActivity;
 
     new-instance v1, Lcom/dlsdml99/aero/k;

@@ -31,7 +31,7 @@ jobs:
           if gh release view "$tag" >/dev/null 2>&1; then echo "SKIP=1" >> $GITHUB_ENV; fi
         env: { GH_TOKEN: '${{ github.token }}' }
       - name: Sync version
-        run: python3 tools/syncver.py
+        run: python3 tools/syncver.py && python3 tools/csphash.py
       - name: Build APK
         if: env.SKIP != '1'
         run: |
@@ -83,7 +83,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Sync version
-        run: python3 tools/syncver.py
+        run: python3 tools/syncver.py && python3 tools/csphash.py
       - name: Build site
         run: python3 tools/site.py
         env: { REPO: '${{ github.repository }}', APP_VER: '${{ needs.apk.outputs.ver }}' }
