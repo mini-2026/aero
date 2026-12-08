@@ -978,18 +978,6 @@
     return-void
 .end method
 
-.method public installUpdate()V
-    .locals 3
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
-
-    iget-object v0, p0, Lcom/dlsdml99/aero/MainActivity$Bridge;->this$0:Lcom/dlsdml99/aero/MainActivity;
-    invoke-static {v0}, Lcom/dlsdml99/aero/MainActivity;->o(Lcom/dlsdml99/aero/MainActivity;)Landroid/webkit/WebView;
-    move-result-object v1
-    const-string v2, "mini-2026/aero"
-    invoke-static {v0, v1, v2}, Lupd/U;->start(Landroid/app/Activity;Landroid/webkit/WebView;Ljava/lang/String;)V
-    return-void
-.end method
 
 .method public updateInBrowser()V
     .locals 2
