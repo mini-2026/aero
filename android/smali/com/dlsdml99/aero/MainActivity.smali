@@ -4314,7 +4314,7 @@
 
     .line 102
     .line 103
-    const v0, -0xf4ede6
+    const v0, -0x181410
 
     .line 104
     .line 105
