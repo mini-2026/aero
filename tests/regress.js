@@ -30,6 +30,7 @@ const st=(legs,x={})=>({'chalkak.v1':{trips:[{id:'t1',legs,names:[],passes:[],s:
  await one('여행기간 머리말',['여행기간 2027년 1월 2일 ~ 2027년 1월 5일','TW213 2027년 1월 2일 ICN 10:00 KIX 11:50','TW214 KIX 13:00 ICN 15:00'],'TW213 ICN KIX 2027-01-02 10:00 11:50/TW214 KIX ICN 2027-01-05 13:00 15:00');
  await one('25/01/2027',['KE703 25/01/2027 ICN 10:25 NRT 12:50'],'KE703 ICN NRT 2027-01-25 10:25 12:50');
  ok('국내 왕복 짝짓기',await page.evaluate(ls=>{state.trips=[];ls.forEach(l=>upsertTrip([l],null));const r=state.trips.map(t=>t.legs.map(l=>l.date.slice(8)).sort().join('-')).sort().join();state.trips=[];save();return r},[L('KE1','GMP','CJU','2027-01-10','07:00','08:10'),L('KE1','GMP','CJU','2027-01-20','07:00','08:10'),L('KE2','CJU','GMP','2027-01-12','20:00','21:10'),L('KE2','CJU','GMP','2027-01-22','20:00','21:10')])==='10-12,20-22');
+ await one('2:40P',['OZ 202 ICN LAX','DEPARTS 02JAN 2:40P ARRIVES 8:40A'],'OZ202 ICN LAX 2027-01-02 14:40 08:40');
  const G=ls=>page.evaluate(ls=>journeysOf({id:'g'+Math.random(),legs:ls}).js.map(j=>j.length).join(),ls);
  ok('후쿠오카 1박',await G([L('KE787','ICN','FUK','2027-01-15','09:00','10:20'),L('KE788','FUK','ICN','2027-01-16','08:00','09:30')])==='1,1');
  ok('제주 당일',await G([L('KE1','GMP','CJU','2027-01-15','07:00','08:10'),L('KE2','CJU','GMP','2027-01-15','20:00','21:10')])==='1,1');
