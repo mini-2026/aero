@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-theme="light"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'sha256-/L+8W8GDeGleHSpc61IH0bnxi2vyjmmonytwvDxuL58=' 'sha256-NmbIbLXo00/LjHZ2Hz7wZ0cCWlISPlMpvgq5RsBxss4=' 'sha256-Xr0Nm6naM48a53MiNb7QYmiVyTS0PUKouUXHml+OdNY=' 'sha256-tf8aLMNYl/jlQHNYMHV/G6YNeeHl1iDbE2zxuxmAN94='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://api.github.com https://api.open-meteo.com https://open.er-api.com data: blob:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="ko" data-theme="light"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'sha256-9/1HZbmdArMyX0+bHiIcHwPkPKa34mkTu57YtC6OURc=' 'sha256-NmbIbLXo00/LjHZ2Hz7wZ0cCWlISPlMpvgq5RsBxss4=' 'sha256-X/+G/HXb26PRBJtOC0x6XIHu7xbXTRuZMrB6FdCbx0U=' 'sha256-hedye/Q4gN/H8eccDcjTn2/p9SMus18vlpeG1Bex1JU='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://api.github.com https://api.open-meteo.com https://open.er-api.com data: blob:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}.leave-ask{position:sticky;bottom:0;z-index:20;margin:12px 0 0;padding:14px;border-radius:14px;background:#1F2430;color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.28)}.leave-ask p{margin:0 0 10px;font-size:15px;font-weight:600;line-height:1.4;color:#fff}.leave-row{display:flex;gap:8px}.leave-row button{flex:1;min-height:48px;border:0;border-radius:10px;font:inherit;font-size:15px;font-weight:600;cursor:pointer;background:rgba(255,255,255,.14);color:#fff}.leave-row .la-save{background:#FFD24A;color:#1F2430}.leave-ask .la-never{display:block;width:100%;margin-top:8px;min-height:48px;border:0;background:none;color:rgba(255,255,255,.85);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer}.leave-note{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 12px);transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:12px;max-width:92vw;padding:10px 14px;border-radius:12px;background:#1F2430;color:#fff;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.28)}.leave-note button{min-height:48px;padding:0 10px;border:0;border-radius:8px;background:rgba(255,255,255,.16);color:#fff;font:inherit;font-weight:700;cursor:pointer}
 /* 버전 표시 — 모든 앱·게임 공통(크기·모양·색 같게, 12/13). 12/27부터 바탕 없이 글자만, 앞 두 자리만. 평소: 회색(어두운 화면 흰색) / 업데이트 필요: 노란 굵은 글씨 */
 #ver{display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;height:26px!important;min-height:26px!important;width:auto!important;min-width:0!important;padding:0 10px!important;border:0!important;border-radius:999px!important;background:transparent!important;color:#4A515C!important;box-shadow:none!important;font:700 12px/1 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif!important;letter-spacing:0!important;text-decoration:none!important;text-shadow:none!important;opacity:1!important;position:relative!important}
@@ -19,7 +19,7 @@
   --ground:#E7EBF0; --paper:#FFFFFF; --paper-2:#F3F5F8; --ink:#132033; --ink-2:#4A596C; --ink-3:#5B6778; --rule:#D0D8E1;
   --amber:#F2AE00; --amber-ink:#7E5300; --amber-soft:#FFF1C9;
   --route:#2459C2; --route-soft:#E2EAFA;
-  --ok:#136B42; --ok-soft:#DFF2E7; --warn:#9E5E00; --warn-soft:#FCEDD2; --bad:#B9312A; --bad-soft:#FAE1DE;
+  --ok:#136B42; --ok-soft:#DFF2E7; --warn:#8F5400; --warn-soft:#FCEDD2; --bad:#B9312A; --bad-soft:#FAE1DE;
   --board:#16202B; --board-2:#0E161F; --board-ink:#FFC62E; --board-text:#E9EEF4; --board-dim:#8E9BAA; --board-rule:#2A3644;
   --shadow:0 1px 2px rgb(19 32 51 / .06), 0 8px 22px rgb(19 32 51 / .07);
   --on-amber:#1A1405; --scrim:rgb(8 13 19 / .55);
@@ -133,7 +133,7 @@ main.wrap{display:flex;flex-direction:column;gap:14px;padding-block:4px calc(112
 .al-code{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--route-soft);color:var(--route);font-family:var(--f-mono);font-weight:600;font-size:14px}
 .al-name{font-weight:700;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fno{font-family:var(--f-mono);font-weight:600;font-size:14px;color:var(--ink-2);white-space:nowrap}
-.pass-route{display:grid;grid-template-columns:1fr minmax(64px,auto) 1fr;gap:8px;align-items:start;padding:10px 16px 16px}
+.pass-route{display:grid;grid-template-columns:minmax(0,1fr) minmax(56px,auto) minmax(0,1fr);gap:8px;align-items:start;padding:10px 16px 16px}
 .end{min-width:0}
 .end.r{text-align:right}
 .code{font-family:var(--f-display);font-weight:700;font-size:46px;line-height:1;letter-spacing:.01em;white-space:nowrap}
@@ -216,7 +216,7 @@ nav.bar .btn{flex:1 1 auto;min-width:0;justify-content:center}
 
 /* sheets */
 .scrim{position:fixed;inset:0;z-index:20;background:var(--scrim);display:flex;align-items:flex-end;justify-content:center}
-.sheet{background:var(--paper);width:100%;max-width:600px;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding-top:18px;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:14px}
+.sheet{background:var(--paper);width:100%;max-width:600px;max-height:calc(88vh / var(--zf,1));overflow:auto;border-radius:20px 20px 0 0;padding-top:18px;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:14px}
 .sheet-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .sheet-head h2{margin:0;font-size:18px}
 .x{flex:none;background:var(--paper-2);border:0;border-radius:999px;width:48px;height:48px;display:grid;place-items:center;color:var(--ink-2)}
@@ -238,12 +238,12 @@ nav.bar .btn{flex:1 1 auto;min-width:0;justify-content:center}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .form label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700;color:var(--ink-3);min-width:0}
 .form label.full{grid-column:1/-1}
-.form input{border:1px solid var(--rule);background:var(--paper-2);border-radius:10px;padding:10px 12px;min-height:48px;font-size:15px;font-weight:600;color:var(--ink);width:100%;min-width:0}
+.form input{border:1px solid var(--rule);background:var(--paper-2);border-radius:10px;padding:10px 12px;min-height:48px;font-size:16px;font-weight:600;color:var(--ink);width:100%;min-width:0}
 .trip-row{display:flex;align-items:center;gap:8px}
 .trip-row .jrow{flex:1;min-width:0}
 .del{background:none;border:1px solid var(--rule);border-radius:12px;min-width:48px;height:48px;display:grid;place-items:center;color:var(--ink-3)}
 .del.confirm{background:var(--bad);border-color:var(--bad);color:var(--paper);padding:0 10px;font-size:14px;font-weight:700}
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:12px;font-size:14px;font-weight:600;max-width:min(92vw,520px);box-shadow:var(--shadow)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:12px;font-size:14px;font-weight:600;width:max-content;max-width:min(92vw,520px);box-sizing:border-box;box-shadow:var(--shadow)}
 #h5q{position:absolute;left:-10000px;top:0;width:640px;height:10px;overflow:hidden}
 @media (max-width:380px){ .fields{grid-template-columns:repeat(2,minmax(0,1fr))} .code{font-size:clamp(28px,11vw,40px)} }
 @media (prefers-reduced-motion: reduce){ *{animation:none!important;transition:none!important} }
@@ -269,6 +269,7 @@ nav.bar .btn{flex:1 1 auto;min-width:0;justify-content:center}
 .rt-grid dt{font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--ink-3)}
 .rt-grid dd{margin:0;font-family:var(--f-display);font-size:22px;font-weight:600;line-height:1.2;overflow-wrap:anywhere}
 .rt-grid dd.st{font-family:var(--f-body);font-size:15px;font-weight:800;color:var(--ok);line-height:1.9}
+.rt-grid dd.st.off{color:var(--bad)}
 
 .dest{display:flex;flex-direction:column;gap:12px}
 .dest-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
@@ -281,7 +282,9 @@ nav.bar .btn{flex:1 1 auto;min-width:0;justify-content:center}
 .wx .d{font-size:14px;color:var(--ink-2)}
 .wx .note{font-size:14px;color:var(--ink-3);max-width:120px}
 .dest-sub{margin:0;font-size:14px;color:var(--ink-2)}
-.dest-acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dest-acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dest-acts .row-btn{overflow-wrap:anywhere;word-break:keep-all}
+:root[data-fs="2"] .code{font-size:clamp(24px,8.4vw,40px)}@media (max-width:340px){:root[data-fs="2"] .code{font-size:22px}}.rt-head{flex-wrap:wrap}.rt-head .tag{white-space:normal}
+body:has(#layer > *) .bak-host,body:has(#toast:not([hidden])) .bak-host{visibility:hidden}
 .row-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;border:1px solid var(--rule);background:var(--paper-2);border-radius:12px;padding:11px 12px;font-size:14px;font-weight:700;color:var(--ink);min-height:48px;min-width:0}
 .row-btn b{font-family:var(--f-mono);font-size:14px;color:var(--route);white-space:nowrap;flex:none}
 .row-btn.full{grid-column:1/-1}
@@ -367,7 +370,7 @@ nav.bar .btn{flex:1 1 auto;min-width:0;justify-content:center}
 .share-text{white-space:pre-wrap;word-break:break-word;background:var(--paper-2);border:1px solid var(--rule);border-radius:12px;padding:12px;font-size:14px;margin:0;font-family:var(--f-body);user-select:text}
 .trip-find{width:100%;min-height:48px;border:1px solid var(--rule);background:var(--paper-2);border-radius:12px;padding:10px 12px;font-size:16px;color:var(--ink)}
 .trip-sec{margin:6px 2px 0;font-size:14px;font-weight:800;color:var(--ink-3);display:flex;justify-content:space-between;align-items:center;gap:8px}
-.trip-row.past .jrow{opacity:.78}
+.trip-row.past .jrow{opacity:1;color:var(--ink-2)}
 .jrow .m small{display:block;color:var(--ink-3);font-size:14px}
 .toast{display:flex;align-items:center;gap:12px}.toast[hidden]{display:none}
 .toast.top{top:calc(env(safe-area-inset-top,0px) + 10px);bottom:auto}
@@ -377,7 +380,7 @@ nav.bar .btn{flex:1 1 auto;min-width:0;justify-content:center}
 .set-row{display:flex;flex-direction:column;gap:6px}.set-row b{font-size:14px;color:var(--ink-2)}
 /* 좁은 폰 + 아주 크게: 위쪽 종 버튼이 앱 이름을 가리지 않게 */
 @media (max-width:345px){:root[data-fs="2"] .pill{white-space:normal;word-break:keep-all}:root[data-fs="2"] .top-acts{gap:5px}:root[data-fs="2"] .top-acts .icon-btn{width:40px;height:40px}:root[data-fs="2"] .top-acts .trips-btn{padding:5px 8px;min-height:40px;gap:4px}:root[data-fs="2"] .top .brand,:root[data-fs="2"] header .brand{gap:5px}}
-:root[data-fs="1"] body{zoom:1.12} :root[data-fs="2"] body{zoom:1.25}
+:root[data-fs="1"] body{zoom:1.12;--zf:1.12} :root[data-fs="2"] body{zoom:1.25;--zf:1.25}
 /* 글자 크기를 키워도 버전 알약은 그대로 (바깥 zoom을 되돌림) */
 :root[data-fs="1"] #ver{zoom:calc(1 / 1.12)!important} :root[data-fs="2"] #ver{zoom:calc(1 / 1.25)!important}
 /* 글자 크게·아주 크게: 큰 시계 숫자가 카드 밖으로 넘치지 않게 */
@@ -423,7 +426,7 @@ nav.bar .btn{flex:1 1 auto;min-width:0;justify-content:center}
 
 <script>
 'use strict';
-const APP_VERSION = '2.0.11';
+const APP_VERSION = '2.0.12';
 const NATIVE = window.TicketNative || null;            // APK bridge: photo text, GPS, alerts, widget, share, brightness
 const HOME_TZ = 'Asia/Seoul';
 // 웹앱에서만 쓰는 부품: 바깥 CDN이 아니라 같은 사이트(lib/)에 둔 파일 (빌드 때 tools/site.py가 받아 sha256 확인, site/about.json의 lib)
@@ -469,7 +472,7 @@ const TAXI_APPS = {KR:[['카카오 T', 'com.kakao.taxi']], JP:[['GO', 'com.dena.
   TH:GRAB, VN:GRAB, MY:GRAB, SG:GRAB, PH:GRAB, ID:GRAB, KH:GRAB, MM:GRAB};
 const ENTRY = { // what a South Korean passport holder needs, checked 2026-10-31
   JP:{visa:'무비자 90일', forms:[['Visit Japan Web', '입국심사·세관 QR 미리 등록 (권장)', 'https://vjw-lp.digital.go.jp/']]},
-  CN:{visa:'무비자 30일 · 관광·비즈니스·친지 방문·경유 (2026년 12월 31일까지)', until:'2026-12-31'},
+  CN:{visa:'무비자 30일 · 관광·비즈니스·친지 방문·경유 (2028년 12월 31일까지)', until:'2028-12-31'},
   TW:{visa:'무비자 90일', forms:[['온라인 입국신고 (TWAC)', '필수 · 도착 3일 전부터', 'https://niaspeedy.immigration.gov.tw/webacard/']]},
   HK:{visa:'무비자 90일'}, MO:{visa:'무비자 90일'},
   VN:{visa:'무비자 45일 · 더 머물면 전자비자', forms:[['베트남 전자비자', '45일 넘게 머물 때만', 'https://evisa.gov.vn/']]},
@@ -557,7 +560,7 @@ function fmtDur(min){ min = Math.max(0, Math.round(min)); const h = Math.floor(m
 function fmtUntil(ms){
   const diff = Math.round((ms - Date.now()) / 60000);
   if (diff < -60) return '지난 시각이에요';
-  if (diff <= 0) return '지금 출발해요';
+  if (diff <= 0) return '지금 나가면 돼요';
   if (diff < 60) return `${diff}분 후`;
   const d = Math.floor(diff / 1440), h = Math.floor((diff % 1440) / 60), m = diff % 60;
   return d ? `${d}일 ${h}시간 후` : (m ? `${h}시간 ${m}분 후` : `${h}시간 후`);
@@ -565,6 +568,8 @@ function fmtUntil(ms){
 const DEVICE_TZ = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || HOME_TZ; } catch(e){ return HOME_TZ; } })();
 function todayStr(){ return dayKey(Date.now(), DEVICE_TZ); }
 function gcKm(A, B){ const r = Math.PI / 180, dl = (B.lat - A.lat) * r, dn = (B.lon - A.lon) * r; const h = Math.sin(dl/2) ** 2 + Math.cos(A.lat*r) * Math.cos(B.lat*r) * Math.sin(dn/2) ** 2; return 12742 * Math.asin(Math.min(1, Math.sqrt(h))); }
+/* 같은 공항이거나 같은 도시권 공항(나리타·하네다, 인천·김포) */
+function nearApt(a, b){ if (a === b) return true; const A = apt(a), B = apt(b); return !!(A && B) && A.cc === B.cc && gcKm(A, B) < 85; }
 function estFlightMin(from, to){ const A = apt(from), B = apt(to); return A && B ? Math.round(gcKm(A, B) / 780 * 60 + 35) : null; }
 function tzDiffText(tz, ms){
   const d = (offsetMin(tz, ms) - offsetMin(HOME_TZ, ms)) / 60;
@@ -765,7 +770,7 @@ const idb = (() => {
 /* ---------- cleaning text results ---------- */
 const up = v => String(v ?? '').trim().toUpperCase();
 function cleanCode(v, re){ v = up(v); return re.test(v) ? v : null; }
-function cleanDate(v){ v = String(v ?? '').trim(); return /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(Date.parse(v)) ? v : null; }
+function cleanDate(v){ v = String(v ?? '').trim(); return /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(Date.parse(v)) && new Date(Date.parse(v)).toISOString().slice(0, 10) === v ? v : null; }
 function cleanTime(v){
   v = String(v ?? '').trim();
   const m = v.match(/^(\d{1,2})[:.h]?(\d{2})$/);
@@ -843,37 +848,76 @@ function findDates(s){
   const add = (i, y, mo, d) => { if (mo >= 1 && mo <= 12 && d >= 1 && d <= 31) { const v = y ? `${y}-${pad(mo)}-${pad(d)}` : pickYear(mo, d); if (v && !isNaN(Date.parse(v))) out.push({i, v}); } };
   const full = /(20\d{2})\s*[-./년]\s*(\d{1,2})\s*[-./월]\s*(\d{1,2})/g;
   while ((m = full.exec(s))) add(m.index, +m[1], +m[2], +m[3]);
-  const dmy = /\b(\d{1,2})\s?(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\.?\s?('?\d{2,4}(?![:\d시]))?/g;
-  while ((m = dmy.exec(s))) { let y = m[3] ? +m[3].replace("'", '') : null; if (y && y < 100) y += 2000; add(m.index, y, MONTHS[m[2]], +m[1]); }
+  const dmy = /\b(\d{1,2})\s?(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\.?\s?(20\d{2}(?![:\d시])|'?\d{2}(?![:\d시]|\s?[A-K]\b))?/g;
+  while ((m = dmy.exec(s))) { let y = m[3] ? +m[3].replace("'", '') : null; if (y && y < 100) y += 2000; if (y && Math.abs(y - +todayStr().slice(0, 4)) > 2) y = null; add(m.index, y, MONTHS[m[2]], +m[1]); }
   const mdy = /\b(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\.?\s(\d{1,2}),?\s(20\d{2})?/g;
   while ((m = mdy.exec(s))) add(m.index, m[3] ? +m[3] : null, MONTHS[m[1]], +m[2]);
+  /* 01/25/2027처럼 어느 쪽이 월인지 분명할 때만 (01/05/2027은 헷갈려서 직접 고르게) */
+  const num = /(?<!\d)(\d{1,2})[/.](\d{1,2})[/.](20\d{2})(?!\d)/g;
+  while ((m = num.exec(s))) { const a = +m[1], b = +m[2]; if (a > 12 && b <= 12) add(m.index, +m[3], b, a); else if (b > 12 && a <= 12) add(m.index, +m[3], a, b); else if (a === b) add(m.index, +m[3], a, b); }
   const ko = /(?<![\d.])(\d{1,2})\s*월\s*(\d{1,2})\s*일/g;
   while ((m = ko.exec(s))) if (!out.some(o => Math.abs(o.i - m.index) < 8)) add(m.index, null, +m[1], +m[2]);
+  const md = /(?<![\d./-])(\d{1,2})[./](\d{1,2})\.?\s?\([월화수목금토일]\)/g;
+  while ((m = md.exec(s))) add(m.index, null, +m[1], +m[2]);
   return out.sort((a, b) => a.i - b.i);
 }
 function findTimes(s){
   const out = []; let m;
-  const re = /(?<![\d:])([01]?\d|2[0-3])\s?[:시]\s?([0-5]\d)(?!\d)\s*(\(?\+1\)?)?/g;
+  const re = /(?<![\d:])([01]?\d|2[0-3])\s?[:시]\s?([0-5]\d)(?!\d)분?/g;
+  let used = 0;   // 앞 시각이 이미 가져간 'PM'을 다음 시각의 것으로 읽지 않게
   while ((m = re.exec(s))) {
-    const before = s.slice(Math.max(0, m.index - 16), m.index).toUpperCase();
-    out.push({i: m.index, v: pad(+m[1]) + ':' + m[2], plus: !!m[3], boarding: /BOARD|탑승\s*(시간|시각|마감)?\s*$|BDG/.test(before), label: before});
+    let before = s.slice(Math.max(used, m.index - 20), m.index).toUpperCase(), ap = '';
+    const pre = before.match(/(오전|오후|\b[AP]\.?M\.?(?![\s]*\n))\s*$/);
+    if (pre) { ap = pre[1]; before = before.slice(0, pre.index); }
+    let end = m.index + m[0].length;
+    if (!ap) { const suf = s.slice(end, end + 8).match(/^[ \t]?([AP]\.?M\b\.?)/i); if (suf) { ap = suf[1].toUpperCase(); end += suf[0].length; } }
+    const plus = /^\s*\(?\+1/.test(s.slice(end, end + 6)); used = end;
+    let h = +m[1]; if (ap && h <= 12) h = h % 12 + (/^(오후|P)/.test(ap) ? 12 : 0);
+    out.push({i: m.index, v: pad(h) + ':' + m[2], plus, boarding: /BOARD|탑승\s*(시간|시각|마감)?\s*$|BDG/.test(before), label: before});
   }
-  return out;
+  /* '02JAN 1025 1250'처럼 쌍점 없이 적힌 출발·도착 시각 (2026 같은 연도와 헷갈리는 건 빼요) */
+  const raw = /\b\d{1,2}(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\s+(?!20[2-4]\d)([01]\d|2[0-3])([0-5]\d)\s+([01]\d|2[0-3])([0-5]\d)(?!\d)\s*(\+1)?/g;
+  while ((m = raw.exec(s))) { const i = m.index + 6; out.push({i, v: m[1] + ':' + m[2], plus: false, boarding: false, label: ''}, {i: i + 5, v: m[3] + ':' + m[4], plus: !!m[5], boarding: false, label: ''}); }
+  return out.sort((a, b) => a.i - b.i);
+}
+/* 공항 코드처럼 보여도 도시 이름의 앞 글자(SAN FRANCISCO, LOS ANGELES)나 승객 성(KIM/MINJI)이면 건너뜀. 'ICN/INCHEON'처럼 뒤가 그 공항 이름이면 코드로 봄 */
+const CITY_HEAD = new Set(['SAN', 'LOS', 'LAS', 'ABU', 'DAR', 'DEL', 'KOH', 'NHA', 'HAT', 'SAO', 'RIO', 'TEL', 'BEN']);
+const SURNAMES = new Set(['KIM', 'HAN', 'LEE', 'LIM', 'BAE', 'SIN', 'SON', 'SEO', 'YOO', 'JUN', 'MIN', 'NAM', 'HUR', 'HUH', 'GIL', 'JIN', 'CHA', 'KOO', 'PAK', 'YUN', 'YOU', 'SUN', 'WON', 'AHN', 'JOO', 'JEE', 'GOO', 'KAY', 'HWA', 'WOO', 'SUH', 'NOH', 'ROH', 'PYO', 'TAK', 'MOK', 'BAN', 'OHM', 'DAN', 'MAX', 'ANN', 'EUN']);
+function isPlaceWord(c, w){ const a = apt(c); return !!a && w.length >= 3 && `${a.city} ${a.name}`.toUpperCase().split(/[^A-Z]+/).some(x => x.length >= 3 && (x.startsWith(w) || w.startsWith(x))); }
+function notAirport(s, i, c){
+  const rest = s.slice(i + 3, i + 40).split('\n')[0], sp = rest.match(/^ ([A-Z]{3,})/), sl = rest.match(/^ ?\/ ?([A-Z]{2,})/), w = (sp || sl || [])[1];
+  if (!w || isPlaceWord(c, w) || (w.length === 3 && apt(w))) return false;
+  if (sp && CITY_HEAD.has(c)) return !/^(TERMINAL|AIRPORT|INTL|INTERNATIONAL|DEPART|ARRIV|DEP|ARR|TO|GATE)/.test(w);
+  if (sl) return SURNAMES.has(c);
+  const bol = s.lastIndexOf('\n', i) + 1;
+  return SURNAMES.has(c) && i === bol && /^ [A-Z]{2,}( ?[A-Z]{2,})?( (MR|MS|MRS|MISS|MSTR))?$/.test(rest.trimEnd());
 }
 function findAirports(s){
+  /* 'NAME HONG/GILDONG FROM ICN'에서 이름 부분만 가림 (글자 위치는 그대로) */
+  s = s.replace(/((?:NAME|PASSENGER|승객|탑승객|성명|이름)명?[ \t]*:?[ \t]*)([A-Z]{2,} ?\/ ?[A-Z]{2,}|[A-Z]{2,} (?!FROM|TO|KE)[A-Z]{4,})/g, (_, k, n) => k + '.'.repeat(n.length));
   const out = []; let m;
   const re = /(?<![A-Z])([A-Z]{3})(?![A-Z])/g;
   const skip = new Set(['THE', 'AND', 'FOR', 'NOT', 'PNR', 'ETK', 'KRW', 'USD', 'JPY', 'EUR', 'CNY', 'TAX', 'FEE', 'VAT', 'MRS', 'MSS', 'ADT', 'CHD', 'INF', 'SEQ', 'ZONE', 'GATE', 'SEAT', 'OK', 'NIL', 'AIR', 'NON', 'END', 'REF', 'TKT', 'DOC', 'DEP', 'ARR', 'NEW', 'FLY', 'ONE', 'WAY', 'ALL', 'PER', 'KOR', 'JPN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN', 'JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC', 'BAG', 'PCS', 'KGS', 'LBS', 'ECO', 'BUS', 'FIR', 'TER', 'TRM', 'OPR']);
   while ((m = re.exec(s))) {
     const c = m[1]; if (skip.has(c) || !apt(c)) continue;
+    if (s[m.index - 1] !== '(' && notAirport(s, m.index, c)) continue;
     const paren = s[m.index - 1] === '(' || s[m.index + 3] === ')';
     const big = (apt(c) && APT_KO[c]) ? 1 : 0;
     out.push({i: m.index, v: c, score: (paren ? 2 : 0) + big});
   }
+  /* 도시 이름(도쿄·파리)은 공항이 여러 곳이라, 가까이에 같은 도시의 코드가 적혀 있으면 코드만 믿어요.
+     이름끼리 겹치면 더 긴 이름('도쿄 나리타')을 써요 */
+  const codes = out.slice(), names = [];
   for (const [name, code] of koToCode()) {
     let k = s.indexOf(name);
-    while (k >= 0) { if (!out.some(o => Math.abs(o.i - k) < 6 && o.v === code)) out.push({i: k, v: code, score: 1}); k = s.indexOf(name, k + name.length); }
+    while (k >= 0) {
+      const at = k, end = k + name.length;
+      if (!codes.some(o => o.i > at - 12 && o.i < end + 16 && nearApt(o.v, code)) && !names.some(o => at < o.end + 4 && end > o.i - 4 && nearApt(o.v, code)))
+        names.push({i: at, end, v: code, score: 1});
+      k = s.indexOf(name, end);
+    }
   }
+  out.push(...names);
   return out.sort((a, b) => a.i - b.i);
 }
 function parseOcrLines(lines){
@@ -881,7 +925,7 @@ function parseOcrLines(lines){
   const s = raw.replace(/[|]/g, ' ').replace(/[ \t]+/g, ' ');
   const U = s.toUpperCase();
   const flights = []; let m;
-  const fre = /(?<![A-Z0-9])([A-Z][A-Z0-9]|[0-9][A-Z])\s?-?\s?(\d{1,4}[A-Z]?)(?![0-9A-Z])/g;
+  const fre = /(?<![A-Z0-9])([A-Z][A-Z0-9]|[0-9][A-Z])[ \t]?-?[ \t]?(\d{1,4}[A-Z]?)(?![0-9A-Z])/g;
   while ((m = fre.exec(U))) {
     const al = m[1], num = m[2], after = U.slice(m.index + m[0].length, m.index + m[0].length + 3);
     if (!isAirline(al) || /^(KG|PC|KM|MB|GB|AM|PM)/.test(al + num) || /^\s?(KG|K\b|PC|KM|%)/.test(after)) continue;
@@ -892,15 +936,20 @@ function parseOcrLines(lines){
   }
   const dates = findDates(U), times = findTimes(U), apts = findAirports(U);
   const segs = [];
+  /* 날짜(또는 공항·시각)가 편명보다 위에 적히는 표: 첫 편명 앞에는 있고 마지막 편명 뒤에는 없으면, 편마다 바로 위에 적힌 것을 써요 */
+  const above = (arr, n) => flights.length > 1 && arr.filter(x => x.i < flights[0].i).length >= n && arr.filter(x => x.i > flights[flights.length - 1].i).length < n
+    && flights.slice(1).every((f, q) => arr.filter(x => x.i > flights[q].i && x.i < f.i).length >= n);
+  const range = dates.slice(1).map((d, q) => [dates[q], d]).find(([p, d]) => d.i < (flights[0] || {i: 0}).i && /~|∼/.test(U.slice(p.i, d.i)) && d.i - p.i < 40);   // '여행기간 1월 2일 ~ 1월 5일'
+  const dUp = !range && above(dates, 1), aUp = above(apts, 2), tUp = above(times, 2);
   flights.forEach((f, k) => {
     const end = k + 1 < flights.length ? flights[k + 1].i : U.length;
     const startWin = Math.max(k ? flights[k - 1].i + 4 : 0, f.i - 120);
-    const inWin = (arr, a, b) => arr.filter(x => x.i >= a && x.i < b);
-    let ap = inWin(apts, f.i, end); if (ap.length < 2) ap = inWin(apts, startWin, end);
+    const prev = k ? flights[k - 1].i : 0, inWin = (arr, a, b) => arr.filter(x => x.i >= a && x.i < b);
+    let ap = aUp ? inWin(apts, prev, f.i).slice(k ? 0 : -2) : inWin(apts, f.i, end); if (ap.length < 2) ap = inWin(apts, startWin, end);
     const codes = []; for (const a of ap) if (!codes.includes(a.v)) codes.push(a.v);
     if (codes.length < 2) return;
-    let dt = inWin(dates, f.i, end); if (!dt.length) dt = inWin(dates, startWin, end); if (!dt.length && dates.length) dt = [dates.filter(d => d.i < f.i).pop() || dates[0]];
-    let tm = inWin(times, f.i, end); if (tm.length < 2) tm = inWin(times, startWin, end);
+    let dt = dUp ? inWin(dates, prev, f.i).slice(-1) : inWin(dates, f.i, end); if (!dt.length && range) dt = [range[k && k === flights.length - 1 ? 1 : 0]]; if (!dt.length) dt = inWin(dates, startWin, end); if (!dt.length && dates.length) dt = [dates.filter(d => d.i < f.i).pop() || dates[0]];
+    let tm = tUp ? inWin(times, prev, f.i) : inWin(times, f.i, end); if (tm.length < 2) tm = inWin(times, startWin, end);
     const board = tm.find(t => t.boarding), plain = tm.filter(t => !t.boarding);
     const dep = plain[0], arr = plain[1];
     const seg = {airline: f.airline, flight: f.flight, from: codes[0], to: codes[1], date: dt[0] ? dt[0].v : null,
@@ -911,7 +960,7 @@ function parseOcrLines(lines){
     if ((x = win.match(/(?:SEAT|좌석)\s*(?:NO\.?)?\s*:?\s*(\d{1,3}[A-K])\b/))) seg.seat = x[1];
     if ((x = win.match(/(?:GATE|게이트|탑승구)\s*:?\s*([A-Z]?\d{1,3}[A-Z]?)\b/))) seg.gate = x[1];
     if ((x = win.match(/(?:TERMINAL|터미널)\s*:?\s*(\d|[A-Z]\d?)\b/) || win.match(/(?:제\s?(\d)\s?터미널)/) || win.match(/\bT\s?([1-5])\b/))) seg.terminal = x[1];
-    if ((x = win.match(/(\d{1,2})\s?(?:KG|K)\b/) || win.match(/(\d)\s?(?:PC|PCS|PIECE)\b/))) seg.baggage = /PC|PIECE/.test(x[0]) ? x[1] + 'PC' : x[1] + 'K';
+    if ((x = win.match(/(\d{1,2})\s?KG\b/) || win.replace(seg.seat || '\n\n', '').match(/(?<!\d)(\d{2})\s?K\b/) || win.match(/(\d)\s?(?:PC|PCS|PIECE)\b/))) seg.baggage = /PC|PIECE/.test(x[0]) ? x[1] + 'PC' : x[1] + 'K';
     if (/BUSINESS|비즈니스|PRESTIGE|프레스티지/.test(win)) seg.cabin = '비즈니스'; else if (/FIRST|퍼스트/.test(win)) seg.cabin = '퍼스트'; else if (/ECONOMY|이코노미|일반석/.test(win)) seg.cabin = '이코노미';
     if ((x = win.match(/OPERATED BY\s+([A-Z][A-Z0-9])\b/))) seg.operatedBy = x[1];
     segs.push(seg);
@@ -957,6 +1006,8 @@ function groupJourneys(legs){
       let same;
       if (pArr != null && l.depMs != null) same = l.depMs - pArr < 24 * 3600000 && l.depMs - pArr > -2 * 3600000;
       else same = p.date && l.date && (Date.parse(l.date) - Date.parse(p.date)) / 864e5 <= 1 && p.to === l.from;
+      /* 떠났던 곳으로 되돌아가면 24시간 안이라도 환승이 아니라 오는 편 (1박 2일·당일 여행) */
+      if (same && cur.some(x => nearApt(x.from, l.to))) same = false;
       if (!same) { out.push(cur); cur = []; }
     }
     cur.push(l);
@@ -1004,9 +1055,10 @@ function leavePlan(j, s, rtGate){
     boardMs: f.boardMs ?? f.depMs - (intl ? 40 : 30) * 60000, boardEst: f.boardMs == null
   };
 }
+const isCancelled = rt => !!rt && /결항|취소|CANCEL/i.test(rt.status || '');
 function planFor(t, j){
   const f = j[0]; const rt = f.from === 'ICN' ? realtimeFor(t, f, 'dep') : null;
-  if (rt && rt.newDep && rt.newDep !== f.dep) j = [resolveLeg({...f, dep: rt.newDep}, f.i), ...j.slice(1)];
+  if (rt && rt.newDep && rt.newDep !== f.dep) j = [resolveLeg({...f, dep: rt.newDep, date: rt.newDate || f.date}, f.i), ...j.slice(1)];
   return leavePlan(j, journeySettings(t, j), rt && rt.gate);
 }
 function transferInfo(a, b){
@@ -1018,15 +1070,18 @@ function transferInfo(a, b){
     const at = ICN_T2.has(a.operatedBy || a.airline) ? '2' : '1', bt = depTerminal(b)?.t;
     if (bt && at !== bt) icn = [at, bt];
   }
+  /* 그 나라에 처음 들어가는 환승: 미국은 늘, 다른 나라는 국내선으로 갈아탈 때 입국 심사를 받아요 */
+  const A = apt(a.to), entry = !changeAirport && !!A && isIntl(a.from, a.to) && (A.cc === 'US' || !isIntl(b.from, b.to));
   let level = 'unknown';
-  if (gap != null) { const need = changeAirport ? 240 : icn ? 100 : 60; level = gap < need ? 'bad' : gap < need + 60 ? 'warn' : 'ok'; }
-  return {gap, est: a.arrMs == null, changeAirport, icn, level};
+  if (gap != null) { const need = changeAirport ? 240 : entry ? (A.cc === 'US' ? 120 : 90) : icn ? 100 : 60; level = gap < need ? 'bad' : gap < need + 60 ? 'warn' : 'ok'; }
+  return {gap, est: a.arrMs == null, changeAirport, icn, entry, level};
 }
 const ALERT_TYPES = {eve: '전날 밤 9시', pre: '나갈 시각 30분 전', close: '체크인 마감 30분 전'};
 function alertsFor(t){
   const out = [], now = Date.now();
   for (const j of journeysOf(t).js) {
     const p = planFor(t, j); if (!p) continue;
+    if (j[0].from === 'ICN' && isCancelled(realtimeFor(t, j[0], 'dep'))) continue;   // 결항이면 '나갈 시각' 알림을 보내지 않음
     const f = p.f, tz = p.tz, ck0 = checklistFor(t, j), left = ck0 && !ck0.home ? ck0.total - ck0.done : 0;
     const items = [
       {type: 'eve', at: zoned(addDays(dayKey(p.leaveMs, tz), -1), '21:00', tz), title: `내일 ${fmtTime(p.leaveMs, tz)} 공항으로 출발해요`, body: `${f.airline} ${f.flight} ${aptKo(f.from)} → ${aptKo(f.to)} · ${fmtTime(f.depMs, tz)} 출발${left > 0 ? ` · 준비물 ${left}개 남았어요` : ''}`},
@@ -1037,10 +1092,10 @@ function alertsFor(t){
   }
   return out.sort((a, b) => a.at - b.at);
 }
-function allAlerts(){ const trips = state.trips; return trips.flatMap(alertsFor).filter(a => !state.alertsOff[a.type]); }
+function allAlerts(){ const trips = state.trips; return trips.flatMap(alertsFor).filter(a => !state.alertsOff[a.type]).sort((a, b) => a.at - b.at); }
 function nextLeave(realOnly){
   const now = Date.now(); let best = null;
-  for (const t of state.trips) for (const j of journeysOf(t).js) { const p = planFor(t, j); if (p && p.leaveMs > now - 3600000 && (!best || p.leaveMs < best.p.leaveMs)) best = {t, j, p}; }
+  for (const t of state.trips) for (const j of journeysOf(t).js) { const p = planFor(t, j); if (p && !(j[0].from === 'ICN' && isCancelled(realtimeFor(t, j[0], 'dep'))) && p.leaveMs > now - 3600000 && (!best || p.leaveMs < best.p.leaveMs)) best = {t, j, p}; }
   return best;
 }
 function weatherFor(t, l){
@@ -1056,7 +1111,7 @@ function checklistFor(t, j){
   /* 한국으로 돌아올 때: 가는 편의 '입국 준비'처럼 '귀국 준비' (관세청·질병관리청 기준, 2026-11-01 확인) */
   if (cc === 'KR') {
     if (!orig || orig.cc === 'KR') return null;
-    add('kr:duty', '면세 한도 확인 · 1인 $800', 'https://www.customs.go.kr/', '술은 따로 2L·$400까지(병 수 제한 없음), 향수 100ml까지. 넘으면 자진 신고가 유리해요');
+    add('kr:duty', '면세 한도 확인 · 1인 $800', 'https://www.customs.go.kr/', '술은 따로 2L·$400까지(병 수 제한 없음), 향수 100ml, 담배 200개비까지. 넘으면 자진 신고가 유리해요');
     add('kr:declare', '신고할 물건이 있으면 세관 신고', 'https://www.customs.go.kr/', '없으면 신고서를 안 써도 돼요. 관세청 앱으로 모바일 신고도 돼요');
     add('kr:qcode', 'Q-CODE 건강 상태 신고를 해야 하는지 확인', 'https://qcode.kdca.go.kr/', '중점검역관리지역에 머물렀거나 거쳐 왔으면 꼭, 열·기침이 있으면 신고. 지역은 분기마다 바뀌어요');
     add('kr:food', '고기·과일·씨앗은 들여올 수 없어요', null, '육포·소시지 같은 가공품도 안 돼요. 걸리면 과태료');
@@ -1101,19 +1156,22 @@ const storeUrl = pkg => 'https://play.google.com/store/apps/details?id=' + encod
 /* ---------- storage ---------- */
 const state = {trips: [], current: null, focus: {}, exampleS: {}, exampleCheck: {}, open: null, alertsOff: {}, passport: null, icnKey: '', pack: [], theme: 'light'};
 function cleanNotes(o){ const out = {}; if (o && typeof o === 'object') Object.keys(o).filter(k => /^[A-Z0-9]{3}$/.test(k)).slice(0, 80).forEach(k => { const a = Array.isArray(o[k]) ? o[k].filter(x => x && typeof x.id === 'string' && typeof x.text === 'string').map(x => ({id: x.id.slice(0, 12), text: x.text.slice(0, 80)})).slice(0, 30) : []; if (a.length) out[k] = a; }); return out; }
+const mapObj = (o, f) => o && typeof o === 'object' && !Array.isArray(o) ? Object.fromEntries(Object.entries(o).filter(([, v]) => v && typeof v === 'object').map(([k, v]) => [k, f(v)])) : {};
+const cleanS = o => mapObj(o, v => { const n = {}; for (const k of ['travel', 'buffer']) if (Number.isFinite(v[k]) && v[k] >= 0 && v[k] <= 1440) n[k] = v[k]; return n; });
+const cleanRt = o => mapObj(o, v => { const n = {at: +v.at || 0, newDep: v.newDep == null ? null : cleanTime(v.newDep), newDate: v.newDate == null ? null : cleanDate(v.newDate)}; for (const k of ['counter', 'gate', 'status', 'belt', 'exit']) n[k] = typeof v[k] === 'string' ? v[k].slice(0, 30) : null; return n; });
+const cleanWx = o => { const m = mapObj(o, v => ({hi: +v.hi, lo: +v.lo, pop: +v.pop || 0, at: +v.at || 0, text: String(v.text || '—').slice(0, 12)})); for (const k of Object.keys(m)) if (!Number.isFinite(m[k].hi) || !Number.isFinite(m[k].lo)) delete m[k]; return m; };
 /* 저장된 항공권 모양 확인: 망가진 항목이 있어도 앱이 열리게, 쓸 수 있는 것만 남김 */
 function cleanTrips(a){
   if (!Array.isArray(a)) return [];
-  const okLeg = l => l && typeof l === 'object' && typeof l.from === 'string' && typeof l.to === 'string' && /^[A-Z]{3}$/.test(l.from) && /^[A-Z]{3}$/.test(l.to)
-    && (l.date == null || cleanDate(l.date)) && (l.dep == null || cleanTime(l.dep)) && (l.arr == null || cleanTime(l.arr));
+  const okLeg = l => l && typeof l === 'object' && typeof l.from === 'string' && typeof l.to === 'string' && /^[A-Z]{3}$/.test(l.from) && /^[A-Z]{3}$/.test(l.to);
   return a.filter(t => t && typeof t === 'object' && typeof t.id === 'string' && Array.isArray(t.legs)).map(t => {
     /* 날짜·시간·글자 칸도 형식을 확인: 하나라도 망가지면 첫 화면이 통째로 안 그려지므로 그 칸만 비움 */
     const opt = (v, f) => v == null ? null : f(v);
     const legs = t.legs.filter(okLeg).map(l => ({...l, airline: typeof l.airline === 'string' ? l.airline.slice(0, 3) : '', flight: (typeof l.flight === 'string' ? l.flight : String(l.flight ?? '')).slice(0, 8),
-      boarding: opt(l.boarding, cleanTime), arrDate: opt(l.arrDate, cleanDate), terminal: opt(l.terminal, cleanTerm), gate: opt(l.gate, v => cleanStr(v, 6)), seat: opt(l.seat, v => cleanStr(v, 5)),
+      date: opt(l.date, cleanDate), dep: opt(l.dep, cleanTime), arr: opt(l.arr, cleanTime), boarding: opt(l.boarding, cleanTime), arrDate: opt(l.arrDate, cleanDate), terminal: opt(l.terminal, cleanTerm), gate: opt(l.gate, v => cleanStr(v, 6)), seat: opt(l.seat, v => cleanStr(v, 5)),
       pnr: opt(l.pnr, v => cleanStr(v, 8)), cabin: opt(l.cabin, v => cleanStr(v, 20)), baggage: opt(l.baggage, v => cleanStr(v, 12)), operatedBy: opt(l.operatedBy, v => cleanStr(v, 3)), marketing: opt(l.marketing, v => cleanStr(v, 12)),
       seats: l.seats && typeof l.seats === 'object' && !Array.isArray(l.seats) ? Object.fromEntries(Object.entries(l.seats).filter(([k, v]) => typeof v === 'string' && v.length <= 5 && k.length <= 60).slice(0, 12)) : undefined}));
-    return {...t, legs, names: Array.isArray(t.names) ? t.names.filter(n => typeof n === 'string') : [], passes: Array.isArray(t.passes) ? t.passes.filter(p => p && Array.isArray(p.legs)) : [], s: t.s && typeof t.s === 'object' ? t.s : {}, check: t.check && typeof t.check === 'object' ? t.check : {}};
+    return {...t, legs, names: Array.isArray(t.names) ? t.names.filter(n => typeof n === 'string') : [], passes: Array.isArray(t.passes) ? t.passes.filter(p => p && Array.isArray(p.legs)) : [], s: cleanS(t.s), rt: cleanRt(t.rt), wx: cleanWx(t.wx), df: Array.isArray(t.df) ? t.df.filter(x => x && Number.isFinite(x.a) && x.a > 0 && /^[A-Z]{3}$/.test(x.c)).slice(0, 300) : undefined, check: t.check && typeof t.check === 'object' ? t.check : {}};
   }).filter(t => t.legs.length);
 }
 function load(){ try { const d = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); if (d && Array.isArray(d.trips)) { state.trips = cleanTrips(d.trips); state.current = d.current; state.alertsOff = d.alertsOff || {}; state.passport = d.passport || null; state.icnKey = d.icnKey || ''; state.pack = Array.isArray(d.pack) ? d.pack.filter(x => x && typeof x.id === 'string' && typeof x.text === 'string').slice(0, 40) : []; state.aptNotes = cleanNotes(d.aptNotes); state.fs = [0, 1, 2].includes(d.fs) ? d.fs : 0; state.theme = d.thLight2 && ['light', 'dark'].includes(d.theme) ? d.theme : d.thLight2 && d.theme === 'auto' ? '' : 'light'; /* 12/21 저장된 화면 색을 한 번 밝게 */ } } catch(e){} applyLook(); }
@@ -1130,12 +1188,13 @@ window.APP_VIEW = {
 };
 function applyLook(){ const r = document.documentElement; if (state.fs) r.dataset.fs = state.fs; else delete r.dataset.fs; if (state.theme) r.dataset.theme = state.theme; else delete r.dataset.theme; if (window.AppInfo && AppInfo.refresh) AppInfo.refresh(); }
 let saveWarned = 0;
-function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify({trips: state.trips, current: state.current, alertsOff: state.alertsOff, passport: state.passport, icnKey: state.icnKey, pack: state.pack, aptNotes: state.aptNotes || {}, fs: state.fs || 0, theme: state.theme || 'auto', thLight2: 1})); } catch(e){ if (Date.now() - saveWarned > 30000) { saveWarned = Date.now(); setTimeout(() => toast('앱 저장 공간이 가득 차서 저장하지 못했어요. 백업해 둔 뒤 지난 여행을 지워 주세요', null, 7000), 0); } } syncNative(); }
+let saveOk = true;
+function save(){ try { saveOk = true; localStorage.setItem(STORE_KEY, JSON.stringify({trips: state.trips, current: state.current, alertsOff: state.alertsOff, passport: state.passport, icnKey: state.icnKey, pack: state.pack, aptNotes: state.aptNotes || {}, fs: state.fs || 0, theme: state.theme || 'auto', thLight2: 1})); } catch(e){ saveOk = false; if (Date.now() - saveWarned > 30000) { saveWarned = Date.now(); setTimeout(() => toast('앱 저장 공간이 가득 차서 저장하지 못했어요. 백업해 둔 뒤 지난 여행을 지워 주세요', null, 7000), 0); } } syncNative(); }
 const uid = () => Math.random().toString(36).slice(2, 10);
 function syncNative(){
   if (!NATIVE) return;
   try {
-    if (NATIVE.scheduleAlerts) NATIVE.scheduleAlerts(JSON.stringify(state.trips.flatMap(alertsFor).filter(a => !state.alertsOff[a.type]).map(a => ({id: a.id, at: a.at, title: a.title, body: a.body}))));
+    if (NATIVE.scheduleAlerts) NATIVE.scheduleAlerts(JSON.stringify(allAlerts().map(a => ({id: a.id, at: a.at, title: a.title, body: a.body}))));
     const n = nextLeave(true);
     if (NATIVE.updateWidget) NATIVE.updateWidget(JSON.stringify(n ? {time: fmtTime(n.p.leaveMs, n.p.tz), date: fmtDate(n.p.leaveMs, n.p.tz), at: n.p.leaveMs, line: `${n.p.f.airline} ${n.p.f.flight} · ${aptKo(n.p.f.from)} ${termLabel(depTerminal(n.p.f))}`} : {}));
   } catch(e){}
@@ -1186,6 +1245,38 @@ const PLANE = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true
 let lastFlap = '';
 function flaps(str){ let k = 0; return [...str].map(ch => ch === ':' ? '<span class="flap-sep">:</span>' : `<span class="flap" style="--i:${k++}">${esc(ch)}</span>`).join(''); }
 
+/* 집에서 나온 뒤에는 '지금 필요한 시각'을 크게: 공항 → 탑승 시작 / 환승 → 다음 편 / 비행·도착 → 도착 시각 */
+function nowView(t, j, plan, hasPass){
+  const now = Date.now(); if (plan.leaveMs > now - 3600000) return '';
+  const card = (eyebrow, ms, tz, sub, note, acts) => `<section class="board" aria-label="${esc(eyebrow)}">
+    <div class="board-top"><span class="eyebrow">${esc(eyebrow)}</span><span class="board-date">${esc(fmtDate(ms, tz))}</span></div>
+    <div class="flaps num" role="img" aria-label="${esc(fmtTime(ms, tz))}">${flaps(fmtTime(ms, tz))}</div>
+    <div class="board-sub"><span class="cd">${esc(ms > now ? fmtUntil(ms) : `${fmtDur((now - ms) / 60000)} 지났어요`)}</span><span>${esc(sub)}</span></div>
+    ${note ? `<div class="board-alert" role="note">${esc(note)}</div>` : ''}
+    <div class="board-more">${acts}</div></section>`;
+  const pass = hasPass ? '<button class="mini" type="button" data-act="pass-view">탑승권 보기</button>' : '';
+  const share = '<button class="mini" type="button" data-act="share-arr">도착 시각 보내기</button>';
+  if (plan.f.depMs > now) {
+    const f = plan.f, term = depTerminal(f);
+    return card('탑승 시작', plan.boardMs, plan.tz, `${f.airline} ${f.flight} · ${fmtTime(f.depMs, plan.tz)} 출발${plan.gate ? ` · 게이트 ${plan.gate}` : term ? ` · ${termLabel(term)}` : ''}`,
+      plan.closeMs > now ? `체크인·짐 맡기기는 보통 ${fmtTime(plan.closeMs, plan.tz)}에 마감돼요.` : plan.boardEst ? '탑승 시각은 보통 기준이에요. 탑승권이나 전광판을 확인해 주세요.' : '', pass + share);
+  }
+  const late = j[0].depMs != null ? plan.f.depMs - j[0].depMs : 0, arrOf = q => { const a = j[q].arrMs ?? j[q].arrEst; return a == null ? null : a + (q === 0 ? late : 0); };   // 첫 편이 늦게 떴으면 도착도 그만큼 늦춤
+  let k = -1; for (let q = j.length - 1; q > 0; q--) { if (j[q].depMs != null && j[q].depMs <= now) break; k = q; }
+  if (k > 0 && j[k].depMs == null) {
+    const l = j[k], p = j[k - 1], at = arrOf(k - 1), B = apt(p.to); if (at == null || !B) return '';
+    return card(at > now ? `${aptKo(p.to)} 도착 예정` : `${aptKo(p.to)} 도착`, at, B.tz, `다음 편 ${l.airline} ${l.flight}`, `${l.airline} ${l.flight} 출발 시각이 아직 없어요. 아래 항공편에서 넣으면 남은 시간을 알려 드려요.`, pass + share);
+  }
+  if (k > 0) {
+    const l = j[k], tz = (apt(l.from) || {}).tz || DEVICE_TZ, a = arrOf(k - 1), term = depTerminal(l);
+    return card(a != null && a > now ? `${aptKo(l.from)}에서 갈아탈 편` : '환승 · 다음 편 출발', l.depMs, tz, `${l.airline} ${l.flight} · ${aptKo(l.from)} → ${aptKo(l.to)}${l.gate ? ` · 게이트 ${l.gate}` : term ? ` · ${termLabel(term)}` : ''}`,
+      `시각은 ${aptKo(l.from)} 현지 시각이에요. 탑승구는 보통 출발 15~20분 전에 닫혀요. 게이트는 전광판에서 확인해 주세요.`, pass + share);
+  }
+  const l = j[j.length - 1], B = apt(l.to), at = arrOf(j.length - 1); if (at == null || !B) return '';
+  const ck = checklistFor(t, j);
+  return card(at > now ? '도착 예정' : '도착', at, B.tz, `${aptKo(l.to)} 현지 시각${l.arrMs == null || (j.length === 1 && late) ? ' (예상)' : ''}`, j.length === 1 && late > 0 ? `출발이 ${fmtDur(late / 60000)} 늦어져서 도착도 그만큼 늦춘 시각이에요.` : '',
+    (ck ? `<button class="mini" type="button" data-act="checklist">${ck.home ? '귀국 준비' : '입국 준비'} <b>${ck.done}/${ck.total}</b></button>` : '') + share + pass);
+}
 function heroView(t, j, plan){
   const f = j[0], s = journeySettings(t, j), term = depTerminal(f);
   if (!plan) {
@@ -1194,7 +1285,7 @@ function heroView(t, j, plan){
       <div class="need-time">
         <p><b>${esc(f.airline)} ${esc(f.flight)}</b> ${f.src === 'manual' ? '출발 시각을 넣으면 언제 나가야 하는지 계산해 드릴게요.' : '출발 시각이 항공권에 안 보여요. 시각만 알려 주시면 언제 나가야 하는지 계산해 드릴게요.'}</p>
         <div class="row">
-          ${f.date ? '' : `<input id="nt-date" type="date" aria-label="출발 날짜" value="${esc(todayStr())}">`}
+          ${f.date ? '' : `<input id="nt-date" type="date" aria-label="출발 날짜" value="">`}
           <input id="nt-time" type="time" aria-label="출발 시각" value="">
           <button class="btn btn-amber" type="button" data-act="set-time" data-leg="${f.i}">계산하기</button>
         </div>
@@ -1206,6 +1297,7 @@ function heroView(t, j, plan){
   const devTzDiffers = offsetMin(DEVICE_TZ, plan.leaveMs) !== offsetMin(tz, plan.leaveMs);
   const nAlerts = alertsFor(t).filter(a => !state.alertsOff[a.type] && j.some(l => a.id.includes(legKey(l)))).length;
   const hasPass = passesFor(t, j).length > 0;
+  if (!isPastTrip(t)) { const nv = nowView(t, j, plan, hasPass); if (nv) return nv; }
   return `<section class="board" aria-label="공항 출발 시각">
     <div class="board-top"><span class="eyebrow">${plan.f.depMs < Date.now() ? (isPastTrip(t) ? '지난 여행 · 공항으로 출발했던 시각' : '여행 중 · 공항으로 출발했던 시각') : '공항으로 출발'}</span><span class="board-date">${esc(fmtDate(plan.leaveMs, tz))}</span></div>
     <div class="flaps num" role="img" aria-label="${esc(fmtTime(plan.leaveMs, tz))}에 출발">${flaps(fmtTime(plan.leaveMs, tz))}</div>
@@ -1215,7 +1307,7 @@ function heroView(t, j, plan){
       <button class="board-row" type="button" data-act="toggle" data-what="travel" aria-expanded="${open === 'travel'}"><span class="k">공항까지 이동</span><span class="v num">${esc(fmtDur(plan.travel))}</span><span class="h">${s.travel == null ? '기본값 · 눌러서 바꾸기' : '눌러서 바꾸기'}</span></button>
       <button class="board-row" type="button" data-act="toggle" data-what="buffer" aria-expanded="${open === 'buffer'}"><span class="k">공항 도착</span><span class="v num">${esc(fmtTime(plan.arriveMs, tz))}</span><span class="h">출발 ${esc(fmtDur(plan.buffer + (plan.conc ? 10 : 0)))} 전</span></button>
     </div>`}
-    ${open === 'travel' && !isPastTrip(t) ? `<div class="chips" role="group" aria-label="공항까지 이동 시간">${travelChips.map(m => `<button class="chip" type="button" data-act="set" data-what="travel" data-v="${m}" aria-pressed="${plan.travel === m}">${fmtDur(m)}</button>`).join('')}<span class="chip-hint">${NATIVE ? '현재 위치 기준으로 자동 계산돼요. 다르면 골라 주세요.' : '구글 지도 길찾기에서 본 시간으로 골라 주세요. 앱에서는 현재 위치로 자동 계산돼요.'}</span></div>` : ''}
+    ${open === 'travel' && !isPastTrip(t) ? `<div class="chips" role="group" aria-label="공항까지 이동 시간">${travelChips.map(m => `<button class="chip" type="button" data-act="set" data-what="travel" data-v="${m}" aria-pressed="${plan.travel === m}">${fmtDur(m)}</button>`).join('')}<span class="chip-hint">길찾기에서 본 시간과 가까운 걸로 골라 주세요.</span></div>` : ''}
     ${open === 'buffer' && !isPastTrip(t) ? `<div class="chips" role="group" aria-label="공항 도착 여유">${bufChips.map(m => `<button class="chip" type="button" data-act="set" data-what="buffer" data-v="${m}" aria-pressed="${plan.buffer === m}">출발 ${fmtDur(m)} 전</button>`).join('')}<span class="chip-hint">${plan.intl ? '국제선은 보통 2~3시간 전 도착을 권해요.' : '국내선은 보통 1시간 전 도착을 권해요.'}</span></div>` : ''}
     ${isPastTrip(t) ? '' : `<div class="board-actions">
       <a class="btn btn-amber" href="${esc(mapsDir(aptQuery(f.from, term && term.t)))}" target="_blank" rel="noopener">
@@ -1227,7 +1319,7 @@ function heroView(t, j, plan){
       ${hasPass ? `<button class="mini" type="button" data-act="pass-view">탑승권 보기</button>` : ''}
       ${isPastTrip(t) ? '' : `<button class="mini" type="button" data-act="alerts">알림 <b>${nAlerts}</b></button>`}
     </div>`}
-    ${devTzDiffers ? `<p class="tz-note">모든 시각은 ${esc(aptKo(f.from))} 현지 시각이에요. 지금 폰 시간 기준으로는 ${esc(fmtTime(plan.leaveMs, DEVICE_TZ))}에 나가면 돼요.</p>` : ''}
+    ${devTzDiffers && plan.f.depMs > Date.now() ? `<p class="tz-note">모든 시각은 ${esc(aptKo(f.from))} 현지 시각이에요. 지금 폰 시간 기준으로는 ${esc(fmtTime(plan.leaveMs, DEVICE_TZ))}에 나가면 돼요.</p>` : ''}
   </section>`;
 }
 
@@ -1244,9 +1336,9 @@ function realtimeView(t, j){
       : rtNote(l) || '운항 정보는 출발 3일 전부터 나와요. 앱을 열 때마다 새로 받아와요.';
     return `<section class="rt" aria-label="인천공항 실시간"><div class="rt-head"><b>${title}</b><span class="tag">${NATIVE ? (state.icnKey ? '자동' : '설정 필요') : '앱에서 자동으로 받아와요'}</span></div><p>${esc(msg)}</p>${NATIVE && !state.icnKey ? '<button class="row-btn full" type="button" data-act="icn-key">인증키 넣기</button>' : ''}</section>`;
   }
-  const cells = dep ? [['체크인 카운터', rt.counter], ['게이트', rt.gate], ['상태', rt.newDep && rt.newDep !== l.dep ? `${rt.status || '변경'} ${rt.newDep}` : rt.status]] : [['수하물 수취대', rt.belt], ['출구', rt.exit], ['상태', rt.status]];
+  const cells = dep ? [['체크인 카운터', rt.counter], ['게이트', rt.gate], ['상태', rt.newDep && rt.newDep !== l.dep ? `${rt.status || '변경'} ${rt.newDate && rt.newDate !== l.date ? '다음 날 ' : ''}${rt.newDep}` : rt.status]] : [['수하물 수취대', rt.belt], ['출구', rt.exit], ['상태', rt.status]];
   return `<section class="rt" aria-label="인천공항 실시간"><div class="rt-head"><b>${title}</b>${t.example ? '<span class="tag ex">예시</span>' : ''}</div>
-    <dl class="rt-grid">${cells.map(([k, v], i) => `<div><dt>${k}</dt><dd class="${i === 2 ? 'st' : 'num'}">${esc(v || '—')}</dd></div>`).join('')}</dl></section>`;
+    <dl class="rt-grid">${cells.map(([k, v], i) => `<div><dt>${k}</dt><dd class="${i === 2 ? 'st' + (isCancelled(rt) ? ' off' : '') : 'num'}">${esc(v || '—')}</dd></div>`).join('')}</dl></section>`;
 }
 
 function timelineView(j, plan){
@@ -1269,8 +1361,8 @@ function destView(t, j){
   if (!B) return '';
   const at = last.arrMs ?? last.arrEst;
   const w = weatherFor(t, last), ck = checklistFor(t, j);
-  const wx = w ? `<div class="wx"><span class="t num">${esc(w.hi)}° / ${esc(w.lo)}°</span><span class="d">${esc(w.text)} · 비 ${esc(w.pop)}%</span>${t.example ? '<span class="tag ex">예시</span>' : ''}</div>`
-               : `<div class="wx"><span class="note">도착 날짜 날씨는 앱에서 받아와요</span></div>`;
+  const wx = w ? `<div class="wx"><span class="t num">${esc(w.hi)}° / ${esc(w.lo)}°</span><span class="d">${esc(w.text)} · 강수 확률 ${esc(w.pop)}%</span>${t.example ? '<span class="tag ex">예시</span>' : ''}</div>`
+               : isPastTrip(t) ? '' : `<div class="wx"><span class="note">${!NATIVE ? '도착 날짜 날씨는 앱에서 받아와요' : at != null && at - Date.now() > 15 * 864e5 ? '날씨는 도착 2주 전부터 나와요' : '인터넷이 되면 날씨를 받아와요'}</span></div>`;
   return `<section class="card dest" aria-label="도착지">
     <div class="dest-top"><div class="where"><small>도착</small><b>${esc(aptKo(last.to))}</b><span>${esc(aptPlace(last.to))}</span></div>${wx}</div>
     <p class="dest-sub">${at != null ? `${esc(fmtDate(at, B.tz))} ${esc(fmtTime(at, B.tz))} 도착${last.arrMs == null ? ' (예상)' : ''} · ` : ''}${esc(tzDiffText(B.tz, at ?? Date.now()))}</p>
@@ -1353,8 +1445,9 @@ function transferView(a, b){
       `전광판에서 ${esc(b.airline)} ${esc(b.flight)} 탑승구를 확인해요`,
       b.depMs != null ? `탑승구 마감은 보통 출발 15~20분 전이에요 (${esc(fmtTime(b.depMs - 20 * 60000, (apt(b.from) || {}).tz || DEVICE_TZ))}쯤)` : `탑승구 마감은 보통 출발 15~20분 전이에요`
     ];
+    if (x.entry) steps.splice(0, 2, `내리면 '입국 심사 · Immigration' 표지판을 따라가 입국 심사를 받아요`, `짐을 찾아 세관을 지난 뒤 환승 짐 카운터에 다시 부쳐요 (안 찾아도 되는지는 체크인할 때 물어봐 주세요)`, `보안검색을 다시 받아요 (액체류 100ml 규칙 다시 적용)`);
     if (x.icn) steps.splice(1, 0, `제${x.icn[0]}터미널 → 제${x.icn[1]}터미널로 이동해야 해요 (셔틀로 15~20분)`);
-    note = '한 번에 예약한 항공권이면 짐은 보통 최종 목적지까지 가요. 따로 산 항공권이면 짐을 찾아 다시 체크인해야 해요.';
+    note = x.entry ? '여기에서 입국하는 거라 심사 줄에 따라 시간이 많이 달라져요. 내리기 쉬운 앞자리를 고르면 도움이 돼요.' : '한 번에 예약한 항공권이면 짐은 보통 최종 목적지까지 가요. 따로 산 항공권이면 짐을 찾아 다시 체크인해야 해요.';
   }
   const link = x.changeAirport
     ? `<a class="txt-btn" href="${esc(mapsDir(aptQuery(b.from), aptQuery(a.to)))}" target="_blank" rel="noopener">${esc(at)} → ${esc(aptKo(b.from))} 길찾기 ↗</a>`
@@ -1407,9 +1500,13 @@ function render(){
   else if (isPastTrip(t)) { const up = upcomingTrip(); parts.push(`<div class="note-bar"><span>지난 여행이에요${t.legs[0] && t.legs[0].date ? ` (${esc(fmtDateStr(tripSpan(t).legs[0].date, true))})` : ''}. ${up ? '다가오는 여행이 따로 있어요.' : '내 항공권 목록에서 \'지난 여행\'으로 따로 모아 보여요.'}</span>${up ? `<button class="txt-btn" type="button" data-act="pick-trip" data-id="${esc(up.id)}">다음 여행 보기</button>` : ''}</div>`); }
   { const tight = j.findIndex((l, k) => k && transferInfo(j[k - 1], l).level === 'bad');
     if (tight > 0) parts.push(`<div class="note-bar bad"><span><b>${esc(aptKo(j[tight].from))} 환승 시간이 짧아요.</b> 아래 환승 안내에서 놓쳤을 때 할 일을 확인해 주세요.</span></div>`); }
-  parts.push(heroView(t, j, plan));
-  parts.push(realtimeView(t, j));
-  parts.push(timelineView(j, plan));
+  let cancelled = false;
+  if (!t.example && !isPastTrip(t)) { const cl = j[0].from === 'ICN' ? j[0] : j[j.length - 1].to === 'ICN' ? j[j.length - 1] : null;
+    if (cl && isCancelled(realtimeFor(t, cl))) cancelled = parts.push(`<div class="note-bar bad" role="alert"><span><b>${esc(cl.airline)} ${esc(cl.flight)}편이 결항이에요.</b> 공항으로 나가기 전에 항공사에 먼저 연락해 주세요. 새 항공편을 받으면 다시 넣어 주세요.</span></div>`); }
+  if (!cancelled) parts.push(heroView(t, j, plan));
+  const flown = !isPastTrip(t) && j[0].depMs != null && !!plan && plan.f.depMs < Date.now();   // 떠난 뒤에는 출발 공항 정보·출발 전 일정을 접음
+  if (!(flown && j[0].from === 'ICN')) parts.push(realtimeView(t, j));
+  if (!flown && !cancelled) parts.push(timelineView(j, plan));
   parts.push(destView(t, j));
   parts.push(`<h2 class="sec-title">항공편${j.length > 1 ? ` · ${j.length}구간` : ''}</h2>`);
   j.forEach((l, k) => { if (k) parts.push(transferView(j[k - 1], l)); parts.push(passView(l, !t.example)); });
@@ -1433,37 +1530,40 @@ function abroadOf(j){ const B = apt(j[j.length - 1].to), A = apt(j[0].from); if 
 function clockAt(ms, tz){ return fmtTime(ms, tz); }
 function hourAt(ms, tz){ const p = partsAt(ms, tz); return p.hh + p.mm / 60; }
 function jetTips(j, ab){
-  const last = j[j.length - 1], tz = ab.a.tz, now = Date.now(), d = (offsetMin(tz, now) - offsetMin(HOME_TZ, now)) / 60, ad = Math.abs(d), tips = [];
-  const arrMs = ab.home ? (last.arrMs ?? last.arrEst) : (last.arrMs ?? last.arrEst), arrTz = ab.home ? HOME_TZ : tz;
+  const last = j[j.length - 1], tz = ab.a.tz, arrMs = last.arrMs ?? last.arrEst, at = arrMs ?? Date.now(), clock = (offsetMin(tz, at) - offsetMin(HOME_TZ, at)) / 60, tips = [];
+  /* 12시간이 넘는 시차는 반대로 도는 게 몸에는 더 가까워요 (LA -17시간 = 몸 시계로 7시간 앞당기기) */
+  const d = Math.abs(clock) > 12 ? clock - Math.sign(clock) * 24 : clock, ad = Math.abs(d);
+  const arrTz = ab.home ? HOME_TZ : tz;
   if (arrMs != null) { const ah = hourAt(arrMs, arrTz);
-    if (ah >= 5 && ah < 12) tips.push(['✈️', `도착하면 ${ab.home ? '한국' : '현지'}는 아침이에요. 비행기에서 최대한 자 두면 좋아요.`]);
-    else if (ah >= 12 && ah < 18) tips.push(['✈️', `도착하면 ${ab.home ? '한국' : '현지'}는 낮이에요. 비행기에서는 짧게 한 번만 자요.`]);
-    else tips.push(['✈️', `도착하면 ${ab.home ? '한국' : '현지'}는 밤이에요. 비행기에서는 조금만 자고, 도착해서 바로 자요.`]); }
+    if (ah >= 5 && ah < 12) tips.push(['✈️', `도착하면 ${ab.home ? '한국은' : '현지는'} 아침이에요. 비행기에서 최대한 자 두면 좋아요.`]);
+    else if (ah >= 12 && ah < 18) tips.push(['✈️', `도착하면 ${ab.home ? '한국은' : '현지는'} 낮이에요. 비행기에서는 짧게 한 번만 자요.`]);
+    else tips.push(['✈️', `도착하면 ${ab.home ? '한국은' : '현지는'} 밤이에요. 비행기에서는 조금만 자고, 도착해서 바로 자요.`]); }
   if (ad < 3) { tips.push(['😊', '시차가 작아서 따로 적응하지 않아도 돼요.']); return {d, tips}; }
   const east = ab.home ? d < 0 : d > 0;   // 시계를 앞으로 돌리는 쪽(동쪽)이 더 힘들어요
   if (east) { tips.push(['🌙', '출발 2~3일 전부터 평소보다 1시간씩 일찍 자고 일찍 일어나요.']); tips.push(['☀️', '도착한 다음 날 아침에 햇빛을 30분쯤 쬐면 빨리 적응해요.']); }
   else { tips.push(['🌙', '출발 2~3일 전부터 평소보다 1시간씩 늦게 자요.']); tips.push(['☀️', '도착한 날은 오후 햇빛을 쬐고, 현지 밤 시간까지 버텼다가 자요.']); }
   tips.push(['☕', '도착한 날 낮잠은 20~30분까지만, 커피는 오후 2시 전까지만 마셔요.']);
-  if (ad >= 6) tips.push(['🗓️', `시차가 ${Math.round(ad)}시간이라 몸이 다 맞춰지려면 ${Math.max(2, Math.round(ad / 1.5))}일쯤 걸려요. 첫날 일정은 가볍게 잡아요.`]);
+  if (ad >= 6) tips.push(['🗓️', `${ad !== Math.abs(clock) ? `시계로는 ${Math.round(Math.abs(clock))}시간 차이지만 몸은 ${Math.round(ad)}시간만 맞추면 돼요. ` : `시차가 ${Math.round(ad)}시간이라 `}몸이 다 맞춰지려면 ${Math.max(2, Math.round(ad / 1.5))}일쯤 걸려요. 첫날 일정은 가볍게 잡아요.`]);
   return {d, tips};
 }
-function callWindow(tz){
+function callWindow(tz, now){
   // 한국 시간 오전 9시~밤 10시가 현지로 몇 시인지
-  const now = Date.now(), diff = (offsetMin(tz, now) - offsetMin(HOME_TZ, now)) / 60, f = h => { h = ((h % 24) + 24) % 24; const hh = Math.floor(h), mm = Math.round((h - hh) * 60); return `${hh < 12 ? '오전' : '오후'} ${hh % 12 || 12}시${mm ? ' ' + mm + '분' : ''}`; };
+  const diff = (offsetMin(tz, now) - offsetMin(HOME_TZ, now)) / 60, f = h => { h = ((h % 24) + 24) % 24; const hh = Math.floor(h), mm = Math.round((h - hh) * 60); return `${hh < 12 ? '오전' : '오후'} ${hh % 12 || 12}시${mm ? ' ' + mm + '분' : ''}`; };
   return `현지 ${f(9 + diff)} ~ ${f(22 + diff)}`;
 }
 let tzTimer = null;
 function tzSheet(){
   const t = currentTrip(); if (!t) return; const {j} = journeysOf(t), ab = abroadOf(j); if (!ab) return;
-  const tz = ab.a.tz, x = jetTips(j, ab);
+  const tz = ab.a.tz, x = jetTips(j, ab), lastL = j[j.length - 1], arrAt = lastL.arrMs ?? lastL.arrEst ?? Date.now();
+  const nowDiff = tzDiffText(tz, Date.now()), arrDiff = tzDiffText(tz, arrAt);
   const name = esc(regionKo(ab.a.cc));
   openSheet(`<div class="sheet-head"><h2>시차 · ${name}</h2>${X_BTN}</div>
     <div class="tzc"><div><small>${name} 지금</small><b class="num" id="tz-l">${esc(clockAt(Date.now(), tz))}</b><span id="tz-ld">${esc(fmtDate(Date.now(), tz))}</span></div>
       <div><small>한국 지금</small><b class="num" id="tz-k">${esc(clockAt(Date.now(), HOME_TZ))}</b><span id="tz-kd">${esc(fmtDate(Date.now(), HOME_TZ))}</span></div></div>
-    <p class="msg">${esc(tzDiffText(tz, Date.now()))}</p>
+    <p class="msg">${esc(nowDiff)}${arrDiff !== nowDiff ? `. 서머타임이 바뀌어서 도착하는 날에는 ${esc(arrDiff)}` : ''}</p>
     <h3 class="pk-h">${ab.home ? '돌아와서 시차 적응' : '시차 적응 팁'}</h3>
     <ul class="tips">${x.tips.map(([i, s]) => `<li><span aria-hidden="true">${i}</span><p>${esc(s)}</p></li>`).join('')}</ul>
-    ${ab.home ? '' : `<h3 class="pk-h">한국 가족에게 연락하기 좋은 시간</h3><p class="msg">${esc(callWindow(tz))} <small>(한국 오전 9시~밤 10시)</small></p>`}`, '시차');
+    ${ab.home ? '' : `<h3 class="pk-h">한국 가족에게 연락하기 좋은 시간</h3><p class="msg">${esc(callWindow(tz, arrAt))} <small>(한국 오전 9시~밤 10시)</small></p>`}`, '시차');
   clearInterval(tzTimer);
   tzTimer = setInterval(() => { const l = $('#tz-l'); if (!l) { clearInterval(tzTimer); return; } const n = Date.now(); l.textContent = clockAt(n, tz); $('#tz-k').textContent = clockAt(n, HOME_TZ); $('#tz-ld').textContent = fmtDate(n, tz); $('#tz-kd').textContent = fmtDate(n, HOME_TZ); }, 15000);
 }
@@ -1481,7 +1581,7 @@ function aptNotesSheet(code, prefill){
   openSheet(`<div class="sheet-head"><h2>${esc(aptKo(code))} 공항 메모</h2>${X_BTN}</div>
     ${list.length ? `<ul class="checks notes">${list.map(x => `<li><span aria-hidden="true">📍</span><button class="ie" type="button" data-act="ie" data-kind="note" data-code="${esc(code)}" data-id="${esc(x.id)}" aria-label="${esc(x.text)} 고치기">${esc(x.text)}</button><button class="pk-x" type="button" data-act="note-del" data-code="${esc(code)}" data-id="${esc(x.id)}" aria-label="${esc(x.text)} 지우기">×</button></li>`).join('')}</ul><p class="ie-tip">글자를 누르면 바로 고칠 수 있어요</p>` : ex}
     <div class="pk-chips">${NOTE_CHIPS.map(c => `<button class="pk-c" type="button" data-act="note-chip" data-code="${esc(code)}" data-text="${esc(c)}">+ ${esc(c)}</button>`).join('')}</div>
-    <div class="pk-add"><input id="note-in" type="text" maxlength="80" placeholder="어디에 있는지 적어요" autocomplete="off" value="${esc(prefill || '')}"><button class="btn btn-secondary" type="button" data-act="note-add" data-code="${esc(code)}">추가</button></div>
+    <div class="pk-add"><input id="note-in" type="text" maxlength="80" placeholder="어디에 있는지 적어요" autocomplete="off" value="${esc(prefill || '')}"><button class="btn btn-secondary" type="button" data-save data-act="note-add" data-code="${esc(code)}">추가</button></div>
     <a class="txt-btn" href="${esc(mapsSearch(aptQuery(code)))}" target="_blank" rel="noopener">구글 지도에서 ${esc(aptKo(code))}공항 보기 ↗</a>`, '공항 메모');
   const inp = $('#note-in'); if (inp && prefill) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
 }
@@ -1512,13 +1612,25 @@ function undoable(msg, snap, imgsOf, reopen){
   undoBox = box;
   toast(msg, {label: '되돌리기', fn(){ if (box.done) return; box.done = true; undoBox = null; const o = JSON.parse(snap); state.trips = cleanTrips(o.trips); state.current = o.current; state.pack = o.pack || []; state.aptNotes = o.aptNotes || {}; save(); render(); if (reopen) { if ($('#layer').firstChild) reopen(); } else if ($('#layer').firstChild && $('#trip-find')) tripsSheet(); toast('되돌렸어요'); }, done: () => box.finish()});
 }
+/* 창을 닫으면 누른 버튼으로 초점을 되돌리고, 창이 열린 동안 Tab은 창 안에서만 돌게 */
+let backTo = null;
+function rememberFocus(){ if ($('#layer').firstChild) return; const a = document.activeElement; backTo = a && a !== document.body ? (a.id ? '#' + CSS.escape(a.id) : a.dataset && a.dataset.act ? `[data-act="${a.dataset.act}"]` : null) : null; }
+function trapTab(e){
+  if (e.key !== 'Tab') return; const box = $('#layer').firstChild; if (!box) return;
+  const list = [...box.querySelectorAll('button, a[href], input, select, textarea, [tabindex="0"]')].filter(x => !x.disabled && x.offsetParent !== null); if (!list.length) return;
+  const i = list.indexOf(document.activeElement);
+  if (i < 0 || (e.shiftKey && i === 0) || (!e.shiftKey && i === list.length - 1)) { e.preventDefault(); list[e.shiftKey ? list.length - 1 : 0].focus(); }
+}
+document.addEventListener('keydown', trapTab);
 function openSheet(html, label){
-  closeSheet();
+  const was = $('#layer .sheet'), keep = was && was.getAttribute('aria-label') === label ? was.scrollTop : 0;
+  rememberFocus(); const back = backTo; closeSheet(); backTo = back;
   $('#layer').innerHTML = `<div class="scrim" data-act="scrim"><div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(label)}">${html}</div></div>`;
   const first = $('#layer').querySelector('input:not([type=checkbox]), button:not(.x)'); if (first) first.focus({preventScroll: true});
+  if (keep) $('#layer .sheet').scrollTop = keep;   // 같은 창을 다시 그릴 때 보던 자리 유지
 }
 function openOverlay(cls, html, label){
-  closeSheet();
+  rememberFocus(); const back = backTo; closeSheet(); backTo = back;
   $('#layer').innerHTML = `<div class="overlay ${cls}" role="dialog" aria-modal="true" aria-label="${esc(label)}">${html}</div>`;
 }
 // 적은 내용이 있을 때 × 나 뒤로 가기로 닫으면 저장할지 묻기 (모든 앱 같은 방식)
@@ -1543,7 +1655,7 @@ function askLeave(box, doClose) {
   var cands = [];
   Array.prototype.forEach.call(box.querySelectorAll('button'), function (b) {
     var t = (b.textContent || '').replace(/\s+/g, ' ').trim();
-    if (!b.disabled && b.offsetWidth >= box.offsetWidth * 0.4 && (b.hasAttribute('data-save') || (t.length <= 14 && /(저장|등록|추가|넣기|만들기|고치기)/.test(t)))) cands.push(b); // 아래쪽 큰 저장 버튼 ('번역해서 넣기'처럼 앞에 말이 붙어도 찾아요)
+    if (!b.disabled && (b.hasAttribute('data-save') || (b.offsetWidth >= box.offsetWidth * 0.4 && t.length <= 14 && /(저장|등록|추가|넣기|만들기|고치기)/.test(t)))) cands.push(b); // 아래쪽 큰 저장 버튼 ('번역해서 넣기'처럼 앞에 말이 붙어도 찾아요)
   });
   var marked = cands.filter(function (b) { return b.hasAttribute('data-save'); }); if (marked.length === 1) cands = marked;
   var save = cands.length === 1 ? cands[0] : null; // 큰 저장 버튼이 딱 하나일 때만 (헷갈리면 묻지 않고 닫아요)
@@ -1569,6 +1681,7 @@ function leaveCheck(){ const sh = $('#layer .sheet'); if (!sheetDirty || !sh) re
 function closeSheet(){
   sheetDirty = false;
   $('#layer').innerHTML = '';
+  if (backTo) { const b = document.querySelector(backTo); backTo = null; if (b) b.focus({preventScroll: true}); }
   objUrls.forEach(u => URL.revokeObjectURL(u)); objUrls = [];
   if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
   if (NATIVE && NATIVE.setBrightness) try { NATIVE.setBrightness(-1); } catch(e){}
@@ -1627,7 +1740,7 @@ function alertsSheet(){
   openSheet(`<div class="sheet-head"><h2>알림·위젯</h2>${X_BTN}</div>
     ${state.trips.length ? '<p class="msg">출발 전에 세 번 알려 드려요. 스위치는 같은 종류의 알림을 모두 켜고 꺼요.</p>' : ''}
     ${rows ? `<ul class="list">${rows}</ul>` : `<p class="msg">${state.trips.length ? '다가오는 알림이 없어요.' : '항공권을 넣으면 출발 전에 세 번 알려 드려요.'}</p>`}
-    <p class="foot-note">${NATIVE ? '알림은 이 시각에 자동으로 울려요.' : '미리보기에서는 알림이 울리지 않아요. 앱에서는 이 시각에 자동으로 알려 드려요.'}</p>
+    <p class="foot-note">${NATIVE ? '알림은 이 시각에 울려요. 폰이 절전 중이면 몇 분 늦을 수 있어요. 울리지 않으면 폰 설정에서 Aero 알림이 켜져 있는지 확인해 주세요.' : '미리보기에서는 알림이 울리지 않아요. 앱에서는 이 시각에 자동으로 알려 드려요.'}</p>
     <h3 class="sub-h">홈 화면 위젯</h3>
     ${n ? `<div class="widget-mock" aria-label="위젯 미리보기"><small>공항 출발 · ${esc(fmtDate(n.p.leaveMs, n.p.tz))}</small><span class="t num">${esc(fmtTime(n.p.leaveMs, n.p.tz))}</span><span>${esc(n.p.f.airline)} ${esc(n.p.f.flight)} · ${esc(aptKo(n.p.f.from))} ${esc(termLabel(depTerminal(n.p.f)))}</span><span>${esc(fmtUntil(n.p.leaveMs))}</span></div>` : '<p class="msg">다가오는 출발이 없어요.</p>'}
     <p class="foot-note">앱을 설치하면 홈 화면에 이 위젯을 붙일 수 있어요. 앱을 열지 않아도 출발 시각이 보여요.</p>
@@ -1638,7 +1751,7 @@ function packBlock(mine){ const li = x => `<li>${x.mine ? `<button class="pk-x" 
   return `    <h3 class="pk-h">내 짐 <small>한 번 넣으면 다음 여행에도 그대로</small></h3>
     ${mine.length ? `<ul class="checks">${mine.map(li).join('')}</ul><p class="ie-tip">글자를 누르면 바로 고칠 수 있어요</p>` : ''}
     <div class="pk-chips">${PACK_SUGGEST.filter(s => !(state.pack || []).some(x => x.text === s)).map(s => `<button class="pk-c" type="button" data-act="pack-add" data-text="${esc(s)}">+ ${esc(s)}</button>`).join('')}</div>
-    <div class="pk-add"><input id="pk-in" type="text" maxlength="40" placeholder="직접 넣기 (예: 카메라)" autocomplete="off"><button class="btn btn-secondary" type="button" data-act="pack-add">추가</button></div>
+    <div class="pk-add"><input id="pk-in" type="text" maxlength="40" placeholder="직접 넣기 (예: 카메라)" autocomplete="off"><button class="btn btn-secondary" type="button" data-save data-act="pack-add">추가</button></div>
 `; }
 function checklistSheet(){
   const t = currentTrip(), {j} = journeysOf(t), ck = checklistFor(t, j);
@@ -1697,12 +1810,12 @@ function dutyCalcSheet(){
       ? `한도보다 $${nf(sum - DF_LIMIT)} 넘어요. 세관에 자진 신고하면 관세를 30%(최대 20만 원) 덜 내요`
       : `한도까지 $${nf(DF_LIMIT - sum)} 남았어요`}</span></div>`;
   openSheet(`<div class="sheet-head"><h2>면세 한도 계산기</h2>${X_BTN}</div>
-    <p class="msg">1인 $${DF_LIMIT}까지 면세 · 술(2L·$400)·향수(100ml)는 따로 쳐요. 한 사람 몫만 넣어 주세요.</p>
+    <p class="msg">1인 $${DF_LIMIT}까지 면세 · 술(2L·$400)·향수(100ml)·담배(200개비)는 따로 쳐요. 한 사람 몫만 넣어 주세요.</p>
     ${status}
     ${rows ? `<ul class="df-list">${rows}</ul><p class="ie-tip">글자를 누르면 바로 고칠 수 있어요</p>` : ''}
     <div class="df-add"><div class="seg" role="group" aria-label="통화">${curs.map(c => `<button type="button" class="seg-b" data-act="df-cur" data-c="${c}" aria-pressed="${c === t.dfCur}">${c}</button>`).join('')}</div>
       <input id="df-amt" type="text" inputmode="decimal" placeholder="금액 (${esc(t.dfCur)})" aria-label="산 물건 금액" autocomplete="off">
-      <button class="btn btn-primary" type="button" data-act="df-add">더하기</button></div>
+      <button class="btn btn-primary" type="button" data-save data-act="df-add">더하기</button></div>
     <div class="sheet-actions">${list.length ? '<button class="btn btn-secondary" type="button" data-act="df-clear">모두 지우기</button>' : ''}<button class="btn btn-secondary" type="button" data-act="checklist">귀국 준비로</button></div>
     <p class="foot-note">환율은 공개 환율(open.er-api.com)을 12시간에 한 번 받아요. 실제 세금은 세관 기준 환율로 계산돼요.</p>`, '면세 한도 계산기');
   if (!dfFx || Date.now() - dfFx.at > 12 * 3600000) loadFx().then(f => { const inp = $('#df-amt'); if (f && inp && !inp.value) dutyCalcSheet(); });
@@ -1744,7 +1857,7 @@ function inlineEdit(el){
 }
 function dfAdd(){
   const t = currentTrip(), inp = $('#df-amt'); if (!t || !inp) return;
-  const a = parseFloat(String(inp.value).replace(/,/g, '').replace(/[^0-9.]/g, ''));
+  const rawA = String(inp.value).replace(/[,\s$₩¥€]/g, ''), man = rawA.match(/^(\d+(?:\.\d+)?)만(?:원)?$/), a = man ? man[1] * 10000 : /^\d+(\.\d+)?[^\d.-]*$/.test(rawA) ? parseFloat(rawA) : NaN;
   if (!(a > 0) || a > 1e12) { toast('금액을 숫자로 넣어 주세요'); inp.focus(); return; }
   (t.df = t.df || []).push({a: Math.round(a * 100) / 100, c: t.dfCur || 'USD'}); save(); dutyCalcSheet(); const n = $('#df-amt'); if (n) n.focus();
 }
@@ -1835,18 +1948,28 @@ function autoFill(){
   if (n && note) { note.textContent = `전에 넣은 기록(${l.date ? fmtDateStr(l.date, true) + ' 항공편' : '같은 편명'})으로 공항·시각을 채웠어요. 다르면 고쳐 주세요.`; note.hidden = false; }
 }
 let formWarned = '';
+const APT_ALIAS = {'서울': ['ICN', 'GMP'], '부산': ['PUS'], '호치민': ['SGN'], '푸켓': ['HKT'], '타이페이': ['TPE', 'TSA'], '하와이': ['HNL'], '엘에이': ['LAX'], '동경': ['NRT', 'HND'], '상해': ['PVG', 'SHA'], '북경': ['PEK', 'PKX'], '대만': ['TPE', 'TSA', 'KHH'], 'SEOUL': ['ICN', 'GMP']};
+const APT_EN = {TOKYO: '도쿄', OSAKA: '오사카', PARIS: '파리', LONDON: '런던', 'NEW YORK': '뉴욕', SHANGHAI: '상하이', BEIJING: '베이징', BANGKOK: '방콕', TAIPEI: '타이베이', MILAN: '밀라노', ROME: '로마'};
+/* 도시 이름만 넣었는데 공항이 여러 곳이면 고르게 함 (readAptInput.many에 후보) */
 function readAptInput(v){
-  v = String(v || '').trim(); const u = v.toUpperCase();
+  readAptInput.many = null;
+  v = String(v || '').trim().replace(/\s*(국제공항|공항)$/, ''); const u = v.toUpperCase();
   if (/^[A-Z]{3}$/.test(u) && apt(u)) return u;
-  const m = u.match(/\(([A-Z]{3})\)|\b([A-Z]{3})\b/); if (m && apt(m[1] || m[2])) return m[1] || m[2];
-  const hit = Object.entries(APT_KO).find(([, n]) => n === v) || Object.entries(APT_KO).find(([, n]) => n.includes(v) && v.length >= 2);
-  return hit ? hit[0] : null;
+  const m = u.match(/\(([A-Z]{3})\)/) || (/^[^A-Z]*[A-Z]{3}[^A-Z]*$/.test(u) ? u.match(/([A-Z]{3})/) : null); if (m && apt(m[1])) return m[1];
+  const lead = u.match(/^([A-Z]{3})[ ,/·-]+([A-Z]{3,})/); if (lead && apt(lead[1]) && isPlaceWord(lead[1], lead[2])) return lead[1];
+  if (APT_EN[u]) v = APT_EN[u]; else if (APT_ALIAS[u]) v = u;
+  const all = Object.entries(APT_KO), exact = all.find(([, n]) => n === v); if (exact) return exact[0];
+  if (v.length < 2) return null;
+  let hits = APT_ALIAS[v] || all.filter(([, n]) => n.includes(v)).map(([c]) => c);
+  if (!hits.length && /^[A-Z .'-]{4,}$/.test(u)) hits = Object.keys(APT_KO).filter(c => { const a = apt(c); return a && (a.city.toUpperCase() === u || a.name.toUpperCase().includes(u)); });
+  if (hits.length > 1) { readAptInput.many = hits.slice(0, 4); return null; }
+  return hits[0] || null;
 }
 function readForm(){
   const val = id => $('#' + id).value.trim();
   const fl = val('ef-flight').toUpperCase().replace(/\s/g, ''), m = fl.match(/^([A-Z0-9]{2})(\d{1,4}[A-Z]?)$/);
-  const from = readAptInput(val('ef-from')), to = readAptInput(val('ef-to'));
-  const err = !m ? '편명을 KE703처럼 적어 주세요.' : !from || !to ? '공항을 ICN, 나리타처럼 적어 주세요.' : from === to ? '출발 공항과 도착 공항이 같아요. 다시 확인해 주세요.' : !cleanDate(val('ef-date')) ? '날짜를 골라 주세요.' : '';
+  const from = readAptInput(val('ef-from')), manyF = readAptInput.many, to = readAptInput(val('ef-to')), many = manyF || readAptInput.many;
+  const err = !m ? '편명을 KE703처럼 적어 주세요.' : many ? `${val(manyF ? 'ef-from' : 'ef-to')}에는 공항이 여러 곳이에요. ${many.map(c => `${aptKo(c)}(${c})`).join(', ')} 중에서 적어 주세요.` : !from || !to ? '공항을 ICN, 나리타처럼 적어 주세요.' : from === to ? '출발 공항과 도착 공항이 같아요. 다시 확인해 주세요.' : !cleanDate(val('ef-date')) ? '날짜를 골라 주세요.' : '';
   const e = $('#ef-err');
   if (err) { e.textContent = err; e.className = 'msg err'; e.hidden = false; formWarned = ''; return null; }
   const v = {airline: m[1], flight: normFlight(m[2]), from, to, date: val('ef-date'), dep: cleanTime(val('ef-dep')), arr: cleanTime(val('ef-arr')), terminal: cleanTerm(val('ef-term')), seat: normSeat(val('ef-seat'))};
@@ -1911,12 +2034,13 @@ async function fileToImages(file){
     const lib = await import(PDFJS_URL); lib.GlobalWorkerOptions.workerSrc = new URL(PDFJS_WORKER, location.href).href;
     const doc = await lib.getDocument({data: new Uint8Array(await file.arrayBuffer()), isEvalSupported: false}).promise;
     const out = [];
-    for (let i = 1; i <= Math.min(doc.numPages, 2); i++) {
+    for (let i = 1; i <= Math.min(doc.numPages, 8); i++) {
       const page = await doc.getPage(i), vp = page.getViewport({scale: 2});
       const c = document.createElement('canvas'); c.width = Math.round(vp.width); c.height = Math.round(vp.height);
       await page.render({canvasContext: c.getContext('2d'), viewport: vp}).promise;
       out.push({bitmap: await toBitmap(c), blob: await canvasBlob(c, 'image/jpeg', 0.9)});
     }
+    if (doc.numPages > 8) toast('PDF는 앞 8쪽까지만 읽어요. 나머지는 캡처해서 올려 주세요');
     return out;
   }
   const bmp = await toBitmap(file);
@@ -1970,10 +2094,10 @@ function scanFail(msg){
   const m = $('#scan-msg'); if (!m) return;
   m.textContent = msg; m.className = 'msg err'; m.hidden = false;
   const a = $('#scan-actions'); a.hidden = false;
-  a.innerHTML = `<button class="btn btn-secondary" type="button" data-act="manual">직접 입력</button><button class="btn btn-primary" type="button" data-act="pick-cam">다시 찍기</button>`;
+  a.innerHTML = `<button class="btn btn-secondary" type="button" data-act="manual">직접 입력</button><button class="btn btn-primary" type="button" data-act="pick-file">다시 고르기</button><button class="btn btn-primary" type="button" data-act="pick-cam">다시 찍기</button>`;
 }
 const TEXT_ERR = {
-  preview: '아이폰(웹)에서는 바코드만 읽어요',
+  preview: '웹에서는 바코드만 읽어요',
 };
 let busy = false;
 async function handleFile(file){
@@ -2020,7 +2144,7 @@ async function finishScan(groups, tLegs, tPax, blob){
     upsertTrip(legs, g.name || tPax, {raw: g.raw, fmt: g.fmt, img: imgKey});
     found = Math.max(found, legs.length);
   }
-  if (!found) { step('done', 'skip'); scanFail(NATIVE ? '항공권에서 항공편을 찾지 못했어요. 바코드나 편명이 잘 보이게 다시 찍거나, 직접 입력해 주세요.' : '바코드를 찾지 못했어요. 아이폰(웹)에서는 바코드만 읽어요. 탑승권 바코드가 잘 보이게 다시 찍거나, 직접 입력해 주세요.'); return; }
+  if (!found) { step('done', 'skip'); scanFail(NATIVE ? '항공권에서 항공편을 찾지 못했어요. 바코드나 편명이 잘 보이게 다시 찍거나, 직접 입력해 주세요.' : '바코드를 찾지 못했어요. 웹에서는 바코드만 읽어요. 탑승권 바코드가 잘 보이게 다시 찍거나, 직접 입력해 주세요.'); return; }
   step('done', 'done');
   refreshLive(false);
   setTimeout(() => { closeSheet(); addedToast(groups.length > 1 ? `탑승권 ${groups.length}장을 한 여정으로 묶었어요` : `항공편 ${found}개를 찾았어요`, upsertTrip.last); }, 650);
@@ -2053,12 +2177,12 @@ const WX = {0:'맑음', 1:'대체로 맑음', 2:'구름 조금', 3:'흐림', 45:
 let liveBusy = false; const wxTried = new Set();
 async function fetchWeather(t, l){
   const B = apt(l.to); if (!B || !l.date) return;
-  const day = l.arrDate || l.date, diff = (Date.parse(day) - Date.parse(todayStr())) / 864e5;
+  const rl = resolveLeg(l, 0), at = rl.arrMs ?? rl.arrEst, day = at != null ? dayKey(at, B.tz) : (l.arrDate || l.date), diff = (Date.parse(day) - Date.parse(todayStr())) / 864e5;
   if (diff < 0 || diff > 15) return;
   t.wx = t.wx || {}; const old = t.wx[legKey(l)];
   if (old && Date.now() - old.at < 3 * 3600000) return;
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${B.lat}&longitude=${B.lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&start_date=${day}&end_date=${day}`;
-  const r = await fetch(url); if (!r.ok) return;
+  const r = await fetch(url); if (!r.ok) throw new Error('http');
   const d = (await r.json()).daily; if (!d || !d.time || !d.time.length) return;
   t.wx[legKey(l)] = {hi: Math.round(d.temperature_2m_max[0]), lo: Math.round(d.temperature_2m_min[0]), text: WX[d.weather_code[0]] || '—', pop: d.precipitation_probability_max[0] ?? 0, at: Date.now()};
 }
@@ -2074,6 +2198,7 @@ function nativeGet(url){
 window.onNativeHttp = (id, status, body) => { const h = (window.__http || {})[id]; if (!h) return; delete window.__http[id]; status === 200 ? h.res(body) : h.rej(new Error('http ' + status)); };
 const pick = (o, ...ks) => { for (const k of ks) for (const x of Object.keys(o || {})) if (x.toLowerCase() === k.toLowerCase() && o[x] != null && String(o[x]).trim() !== '') return String(o[x]).trim(); return null; };
 function hhmm(v){ v = String(v || '').replace(/\D/g, ''); if (v.length >= 12) v = v.slice(8, 12); return v.length === 4 ? v.slice(0, 2) + ':' + v.slice(2) : null; }
+function ymd(v){ v = String(v || '').replace(/\D/g, ''); return v.length >= 12 ? cleanDate(`${v.slice(0, 4)}-${v.slice(4, 6)}-${v.slice(6, 8)}`) : null; }
 async function fetchIncheon(t, l, kind){
   const op = kind === 'dep' ? 'getPassengerDeparturesDeOdp' : 'getPassengerArrivalsDeOdp';
   const flight = (l.airline + l.flight).toUpperCase();
@@ -2084,11 +2209,11 @@ async function fetchIncheon(t, l, kind){
   try { const j = JSON.parse(body); const it = j && j.response && j.response.body && j.response.body.items; items = Array.isArray(it) ? it : (it && it.item ? [].concat(it.item) : []); }
   catch(e){ rtNotes[legKey(l)] = /SERVICE_KEY|등록되지|인증/i.test(body) ? '인증키가 아직 승인되지 않았거나 틀렸어요. 승인까지 1~2시간 걸릴 수 있어요.' : '운항 정보를 읽지 못했어요.'; return; }
   const day = (l.date || '').replace(/-/g, '');
-  const it = items.find(x => (pick(x, 'flightId', 'flight_id') || '').toUpperCase().replace(/\s/g, '') === flight && (!day || String(pick(x, 'scheduleDateTime') || day).startsWith(day))) || items.find(x => (pick(x, 'flightId') || '').toUpperCase().replace(/\s/g, '') === flight);
+  const it = items.find(x => (pick(x, 'flightId', 'flight_id') || '').toUpperCase().replace(/\s/g, '') === flight && (!day || String(pick(x, 'scheduleDateTime') || day).startsWith(day)));
   if (!it) { rtNotes[legKey(l)] = '아직 이 항공편 정보가 없어요. 출발 3일 전부터 나와요.'; return; }
   const sched = hhmm(pick(it, 'scheduleDateTime')), est = hhmm(pick(it, 'estimatedDateTime'));
   const rt = kind === 'dep'
-    ? {counter: pick(it, 'chkinrange', 'chkinRange'), gate: pick(it, 'gatenumber', 'gateNumber'), status: pick(it, 'remark') || '정상', newDep: est && est !== sched ? est : null}
+    ? {counter: pick(it, 'chkinrange', 'chkinRange'), gate: pick(it, 'gatenumber', 'gateNumber'), status: pick(it, 'remark') || '정상', newDep: est && est !== sched ? est : null, newDate: ymd(pick(it, 'estimatedDateTime'))}
     : {belt: pick(it, 'carousel'), exit: pick(it, 'exitnumber', 'exitNumber'), status: pick(it, 'remark') || '도착 예정'};
   t.rt = t.rt || {}; const before = t.rt[legKey(l)];
   t.rt[legKey(l)] = {...rt, at: Date.now()};
@@ -2102,7 +2227,7 @@ async function refreshLive(force){
       const last = j[j.length - 1], end = last.arrMs ?? last.arrEst ?? last.depMs;
       if (end != null && end < now - 6 * 3600000) continue;
       const wk = legKey(last);
-      if (NATIVE && (force || !wxTried.has(wk))) { wxTried.add(wk); try { await fetchWeather(t, last); } catch(e){} }
+      if (NATIVE && (force || !wxTried.has(wk))) { try { await fetchWeather(t, last); wxTried.add(wk); } catch(e){} }
       if (NATIVE && NATIVE.httpGet && state.icnKey) {
         const f = j[0], days = f.date ? (Date.parse(f.date) - Date.parse(todayStr())) / 864e5 : 99;
         if (days > 6 || days < -1) continue;
@@ -2116,6 +2241,7 @@ async function refreshLive(force){
   } finally { liveBusy = false; }
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshLive(false); });
+window.addEventListener('online', () => refreshLive(false));
 function icnKeySheet(){
   openSheet(`<div class="sheet-head"><h2>인천공항 실시간 켜기</h2>${X_BTN}</div>
     <p class="msg">켜지 않아도 돼요. 출발 시각 안내·알림·탑승권 같은 기본 기능은 그대로 다 써요.</p>
@@ -2138,7 +2264,7 @@ function upsertTrip(legs, passenger, passInfo){
   /* 같은 편이 없으면, 이어지는 환승 구간(앞 편 도착 공항에서 24시간 안에 출발)이 있는 여정에 묶는다.
      구간마다 탑승권을 따로 찍거나 직접 넣어도 한 여정의 환승으로 보이게 */
   const follows = (x, y) => {
-    if (!x.to || x.to !== y.from) return false;
+    if (!x.to || !nearApt(x.to, y.from)) return false;
     const X = resolveLeg(x, 0), Y = resolveLeg(y, 0), xa = X.arrMs != null ? X.arrMs : X.arrEst;
     if (xa != null && Y.depMs != null) { const gap = Y.depMs - xa; return gap > -2 * 3600000 && gap < 24 * 3600000; }
     return !!(x.date && y.date) && Math.abs(Date.parse(y.date) - Date.parse(x.date)) <= 864e5;
@@ -2146,7 +2272,7 @@ function upsertTrip(legs, passenger, passInfo){
   if (!t) t = state.trips.find(x => x.legs.some(a => legs.some(b => follows(a, b) || follows(b, a))));
   /* 이어지는 편이 없으면, 도착한 곳에서 45일 안에 다시 떠나는 편(귀국편·다음 도시)도 같은 여행으로 묶는다 */
   const later = (x, y) => {
-    if (!x.to || x.to !== y.from) return false;
+    if (!x.to || !nearApt(x.to, y.from)) return false;
     const X = resolveLeg(x, 0), Y = resolveLeg(y, 0), xa = X.arrMs != null ? X.arrMs : X.arrEst;
     if (xa != null && Y.depMs != null) { const gap = Y.depMs - xa; return gap > 0 && gap < 45 * 864e5; }
     return !!(x.date && y.date) && Date.parse(y.date) >= Date.parse(x.date) && Date.parse(y.date) - Date.parse(x.date) < 45 * 864e5;
@@ -2154,6 +2280,13 @@ function upsertTrip(legs, passenger, passInfo){
   /* 한국 공항으로 돌아온 뒤 다시 떠나는 건 다른 여행이에요 (현지에서 이어질 때만 묶음) */
   const KR = new Set(['ICN', 'GMP', 'PUS', 'CJU', 'TAE', 'CJJ', 'KWJ', 'MWX', 'YNY', 'RSU', 'USN', 'KPO', 'HIN', 'WJU', 'KUV']);
   if (!t) t = state.trips.find(x => x.legs.some(a => legs.some(b => (later(a, b) && !KR.has(a.to)) || (later(b, a) && !KR.has(a.from)))));
+  /* 국내 여행: 떠났던 곳으로 되돌아오는 편은 같은 여행 (제주 2박 3일) */
+  if (!t && legs.length === 1) {
+    const day = l => Date.parse(l.date || '') || 0, near = [];
+    for (const x of state.trips) if (x.legs.length === 1) for (const [a, b] of [[x.legs[0], legs[0]], [legs[0], x.legs[0]]])
+      if (!isIntl(a.from, a.to) && nearApt(a.from, b.to) && later(a, b)) near.push({x, gap: day(b) - day(a)});
+    near.sort((p, q) => p.gap - q.gap); if (near.length) t = near[0].x;   // 날짜가 가장 가까운 편과 짝지음
+  }
   if (t) {
     const main = (t.names || [])[0] || '';
     for (const b of legs) {
@@ -2184,6 +2317,7 @@ function upsertTrip(legs, passenger, passInfo){
   return t;
 }
 function addedToast(msg, t){
+  if (!saveOk) return toast('앱 저장 공간이 가득 차서 저장하지 못했어요. 지난 여행을 지운 뒤 다시 넣어 주세요', null, 7000);
   if (!t || !upsertTrip.hidden || !state.trips.includes(t)) return toast(msg);
   toast(`${msg}. 첫 화면에는 더 가까운 여행이 먼저 나와요`, {label: '보기', fn(){ state.current = t.id; state.open = null; save(); render(); window.scrollTo({top: 0}); }});
 }
@@ -2271,7 +2405,8 @@ document.addEventListener('click', e => {
     const time = cleanTime($('#nt-time').value), dEl = $('#nt-date');
     if (!time) return toast('출발 시각을 골라 주세요');
     const leg = t.legs[+el.dataset.leg]; if (!leg) return;
-    leg.dep = time; if (dEl && cleanDate(dEl.value)) leg.date = dEl.value;
+    if (dEl && !cleanDate(dEl.value)) return toast('출발 날짜를 골라 주세요');
+    const k0 = legKey(leg); leg.dep = time; if (dEl) leg.date = dEl.value; moveLegKey(t, k0, legKey(leg));
     if (!t.example) save(); return render();
   }
   if (act === 'edit') return editSheet(t, +el.dataset.leg);
@@ -2279,7 +2414,8 @@ document.addEventListener('click', e => {
     const v = readForm(); if (!v) return;
     if (editing && editing.trip) {
       const tr = state.trips.find(x => x.id === editing.trip); if (!tr) return closeSheet();
-      const leg = tr.legs[editing.i], oldKey = legKey(leg); Object.assign(leg, v); moveLegKey(tr, oldKey, legKey(leg));
+      const leg = tr.legs[editing.i], oldKey = legKey(leg); if (leg.date !== v.date || leg.dep !== v.dep || leg.arr !== v.arr) leg.arrDate = null;   // 날짜·시각을 고치면 예전 도착 날짜는 쓰지 않음
+      Object.assign(leg, v); moveLegKey(tr, oldKey, legKey(leg));
       if (v.seat) { leg.seats = leg.seats || {}; leg.seats[(tr.names || [])[0] || '탑승객'] = v.seat; }
       state.current = tr.id; save(); render(); closeSheet(); return toast('고쳤어요');
     }
@@ -2329,7 +2465,7 @@ document.addEventListener('change', e => {
   if (el.dataset.alert) { state.alertsOff[el.dataset.alert] = !el.checked; save(); render(); return alertsSheet(); }
   if (el.id === 'pp-exp') { state.passport = cleanDate(el.value); save(); return checklistSheet(); }
 });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#layer').firstChild) { if (!leaveCheck()) closeSheet(); } if (e.key === 'Enter' && e.target && e.target.id === 'df-amt') dfAdd(); if (e.key === 'Enter' && e.target && e.target.id === 'pk-in') { e.preventDefault(); const b = document.querySelector('.pk-add [data-act=pack-add]'); if (b) b.click(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#layer').firstChild) { if (!leaveCheck()) closeSheet(); } if (e.key === 'Enter' && e.target && e.target.id === 'df-amt') dfAdd(); if (e.key === 'Enter' && !e.isComposing && e.target && e.target.id === 'note-in') { const b = $('#layer [data-act=note-add]'); if (b) b.click(); } if (e.key === 'Enter' && e.target && e.target.id === 'pk-in') { e.preventDefault(); const b = document.querySelector('.pk-add [data-act=pack-add]'); if (b) b.click(); } });
 for (const id of ['f-cam', 'f-file']) $('#' + id).addEventListener('change', e => { const f = e.target.files && e.target.files[0]; e.target.value = ''; handleFile(f); });
 document.addEventListener('paste', e => { const f = e.clipboardData && e.clipboardData.files && e.clipboardData.files[0]; if (f && (f.type.startsWith('image/') || f.type === 'application/pdf')) { e.preventDefault(); handleFile(f); } });
 let dropHint = null;
@@ -2349,7 +2485,7 @@ refreshLive(false);
 
 
 <!--APPINFO--><script>
-window.APP_INFO={"name": "Aero", "repo": "mini-2026/aero", "mount": "#ver", "notes": [{"v": "current", "d": "2026.12.27", "items": ["📱 화면이 꺼진 사이 휴대폰이 앱을 정리해도 앱이 꺼지지 않고 다시 열려요"]}, {"v": "v2.0.10", "d": "2026.12.27", "items": ["🔠 글자 크기를 '아주 크게'로 하면 앱 이름이 가려지고 아래 버튼이 잘리던 문제를 고쳤어요", "🔘 백업을 불러올 때 확인 창의 노란 버튼을 안전한 '돌아가기'로 바꿨어요. 기록이 바뀌는 '불러오기'는 빨간 글씨예요"]}, {"v": "v2.0.9", "d": "2026.12.27", "items": ["🔠 글자 크기를 '아주 크게'로 하면 정보 창 '화면' 칸의 버튼이 잘리던 문제를 고쳤어요", "💾 정보 창을 보는 중에 백업 알림이 위에 겹쳐 뜨지 않아요"]}, {"v": "v2.0.8", "d": "2026.12.27", "items": ["🏷️ 왼쪽 아래 버전 표시를 작고 깔끔하게 바꿨어요. 앞 두 자리만 보이고, 누르면 전체 번호와 업데이트 내용이 나와요", "🟡 새 버전이 나오면 버전 글씨가 노랗고 굵게 바뀌어요"]}, {"v": "v2.0.7", "d": "2026.12.24", "items": ["📖 정보 창의 지난 업데이트 내용을 접어 뒀어요 — '지난 업데이트 보기'를 누르면 펼쳐져요"]}, {"v": "v2.0.6", "d": "2026.12.23", "items": ["🔠 글자 크기를 '크게'·'아주 크게'로 해도 왼쪽 아래 버전 표시는 그대로예요"]}, {"v": "v2.0.5", "d": "2026.12.23", "items": ["🔧 정보 창을 열면 백업 알림 줄이 위에 겹쳐 보이던 것을 고쳤어요"]}, {"v": "2.0.4", "d": "2026.12.23", "items": ["🔢 버전 표시를 아래 버튼 줄 위로 옮겼어요 — '직접 입력·캡처·PDF·항공권 찍기' 버튼이 더 넓어졌어요"]}, {"v": "2.0.3", "d": "2026.12.23", "items": ["💾 백업한 지 오래되면 화면 위에 한 줄로 알려 드리고, 정보 창에서 마지막 백업 날짜를 볼 수 있어요"]}, {"v": "2.0.2", "d": "2026.12.23", "items": ["📝 웹에서 '다음부터 묻지 않기' 설정이 다른 앱에까지 적용되던 문제를 고쳤어요"]}, {"v": "2.0.1", "d": "2026.12.23", "items": ["🐦 항공권이 없는 첫 화면과 '내 항공권'에 조종사 새 그림이 생겼어요"]}, {"v": "2.0.0", "d": "2026.12.21", "items": ["☀️ 화면이 어둡게 보이던 문제를 고쳤어요 — 업데이트하면 한 번 '밝게'로 맞춰요 (어둡게 쓰려면 정보 창 '화면'에서 다시 골라 주세요)", "🔢 버전 표시를 새 방식(2.0.0)으로 바꿨어요"]}, {"v": "1.43", "d": "2026.12.21", "items": ["🎨 화면 색·글자 크기를 왼쪽 아래 버전을 누르면 나오는 정보 창의 '화면' 칸으로 옮겼어요 (모든 앱 같은 자리)", "☀️ 화면 색 기본값을 '밝게'로 바꿨어요"]}, {"v": "1.42", "d": "2026.12.21", "items": ["🔄 웹페이지 정보 창도 앱처럼 '지금 쓰는 버전이 최신이에요'와 새 버전 확인 버튼이 보여요"]}, {"v": "1.41", "d": "2026.12.13", "items": ["🔄 정보 창의 '새 버전 확인'을 동그란 아이콘 버튼으로 바꾸고, 버튼을 누르기 쉽게 했어요"]}, {"v": "1.40", "d": "2026.12.13", "items": ["🎨 왼쪽 아래 버전 표시를 모든 앱과 같은 모양·크기로 맞췄어요. 새 버전이 있으면 연노랑으로 바뀌어요", "🗂️ 버전을 누르면 나오는 정보 창을 모든 앱과 같은 카드 모양으로 바꿨어요", "✨ 업데이트 버튼을 작게 줄이고 이름을 '업데이트'로 짧게 바꿨어요"]}, {"v": "v1.39", "d": "2026.12.13", "items": ["🔔 새 버전 알림 창을 없앴어요. 새 버전이 나오면 왼쪽 아래 버전 표시가 진한 노란색으로 바뀌어요 — 눌러서 받으면 돼요"]}, {"v": "v1.38", "d": "2026.12.13", "items": ["🔔 새 버전 확인이 안 됐을 때 '최신이에요'로 잘못 보이던 문제를 고쳤어요. 이제 30분마다 새 버전을 확인해요"]}, {"v": "v1.37", "d": "2026.12.11", "items": ["🛂 중국·몽골 무비자는 2026년 12월 31일까지예요. 그 뒤에 도착하는 여행이면 입국 준비에 '연장됐는지 확인해 주세요'를 함께 보여 드려요"]}, {"v": "1.36", "d": "2026.12.08", "items": ["🔒 휴대폰 보안 검사(Play 프로텍트)에 걸리지 않도록 앱 안에서 바로 설치하는 기능을 뺐어요. 새 버전은 [업데이트 받기]를 누르면 브라우저에서 받아져요. 받은 파일을 열어 설치하면 돼요"]}, {"v": "v1.35", "d": "2026.12.04", "items": ["✏️ 백업 비밀번호가 틀렸을 때 어떻게 하면 되는지 같이 알려 드려요"]}, {"v": "v1.34", "d": "2026.12.03", "items": ["🔒 화면에 몰래 끼워 넣은 코드가 실행되지 않게 한 번 더 막았어요", "🚕 택시 앱 열기는 정해 둔 택시 앱만 열 수 있게 했어요"]}, {"v": "v1.33", "d": "2026.12.03", "items": ["⏰ 휴대폰 알람은 나가기 하루 전부터 맞추고, 이 폰 시각으로 알려 드려요 (며칠 전 눌러서 엉뚱한 날 울리던 문제)", "✈️ 항공편 고치기 창에 다른 항공편에서 적던 좌석이 들어가지 않아요", "🎨 새 버전 알림 글씨를 밝은 화면에서도 잘 보이게 했어요", "✏️ 안내 문구를 다듬었어요"]}, {"v": "v1.32", "d": "2026.11.28", "items": ["🔢 왼쪽 아래와 앱 정보에 예전 버전(v1.28)이 보이던 것을 고쳤어요"]}, {"v": "v1.31", "d": "2026.11.27", "items": ["👓 글자를 크게 해도 출발 시계가 화면에 맞게 보여요", "🔔 알림이 창의 버튼을 가리지 않아요"]}, {"v": "v1.30", "d": "2026.11.26", "items": ["🔤 면세 한도 계산기의 '달러'를 $로 바꿨어요", "✏️ 편명·터미널·좌석 칸에 너무 긴 글이 들어가지 않게 했어요", "✏️ 저장한 뒤에는 '적던 글이 남아 있어요' 알림이 다시 뜨지 않아요"]}, {"v": "v1.29", "d": "2026.11.26", "items": ["🔤 '이심(eSIM)'을 'eSIM'으로 간단히 바꿨어요"]}, {"v": "v1.28", "d": "2026.11.26", "items": ["⬇️ 새 버전을 앱 안에서 바로 받아요. 왼쪽 아래 버전을 누르고 '업데이트 받기'를 누르면 받는 정도(%)가 보이고, 다 받으면 설치 화면이 열려요. 받은 파일은 앱을 다시 열 때 저절로 지워져요", "🔒 받은 파일이 Aero에서 만든 진짜 새 버전인지 확인한 뒤에만 설치해요", "✏️ 공항 메모·내 짐·면세 계산기에 넣은 것을 누르면 그 자리에서 바로 고칠 수 있어요. 고친 뒤 6초 안에 '되돌리기'를 누르면 원래대로 돌아와요", "💾 백업 파일이 너무 크면(20MB 넘음) 그냥 멈추지 않고 파일 크기와 함께 알려 드려요. 너무 커서 불러올 수 없는 백업은 만들기 전에 알려 드려요", "🔢 왼쪽 아래 버전이 v1.26으로 잘못 보이던 문제를 고쳤어요"]}, {"v": "v1.27", "d": "2026.11.26", "items": ["↩️ '이 구간 지우기' 뒤 '되돌리기'를 누르면 구간이 제대로 돌아와요. 메모·내 짐·면세 계산기 물건을 지울 때도 6초 안에 되돌릴 수 있고, '모두 지우기'는 한 번 더 눌러야 지워져요", "🎫 탑승권 보기에서 잘못 찍은 탑승권만 따로 지울 수 있어요", "✏️ 항공편 날짜·편명을 고쳐도 '공항까지 이동' 같은 설정과 탑승권이 그대로 남아요", "🛡 망가진 백업 파일을 불러와도 앱이 하얀 화면으로 멈추지 않아요. 인천공항 인증키는 백업 파일에 넣지 않아요", "📱 아이폰(웹)에서도 PDF와 탑승권 바코드를 읽을 수 있게 고쳤어요", "🔠 작은 글씨와 버튼을 키워서 더 잘 보이고 누르기 쉬워졌어요", "적던 창을 Esc 키로 닫을 때도 저장할지 물어봐요. 항공권이 많아도 '내 항공권'이 빨리 열려요. 지난 여행에는 택시 카드·알림 버튼을 숨겨요"]}, {"v": "v1.26", "d": "2026.11.20", "items": ["📝 적던 글 지키기: 글을 적다가 앱이 꺼져도 사라지지 않아요. 다시 열어 같은 칸을 열면 적던 글이 그대로 이어져요 (필요 없으면 '버리기'를 눌러 주세요)"]}, {"v": "v1.25", "d": "2026.11.20", "items": ["💾 '저장할까요?' 창에서 '다음부터 묻지 않고 바로 저장'을 누르면, 다음부터는 닫을 때 묻지 않고 저장해요. 저장한 뒤 뜨는 '다시 묻기'를 누르면 다시 물어봐요"]}, {"v": "v1.24", "d": "2026.11.20", "items": ["💾 글을 적던 창을 × 나 뒤로 가기로 닫으면 '저장할까요?'라고 물어봐요. '저장'·'저장 안 함'·'계속 적기' 중에 골라 주세요"]}, {"v": "v1.23", "d": "2026.11.20", "items": ["✋ 글을 적던 창의 바깥을 실수로 눌러도 창이 닫히지 않아요. 적던 내용이 사라지지 않게 '입력한 내용이 있어요'라고 알려 드려요. 닫으려면 × 버튼을 눌러 주세요"]}, {"v": "v1.22", "d": "2026.11.20", "items": ["💬 창이 열려 있을 때는 알림이 화면 위쪽에 떠서 창의 버튼을 가리지 않아요"]}, {"v": "v1.21", "d": "2026.11.15", "items": ["✏️ 문구 다듬기: '지금 출발하세요'·'확인하세요'처럼 시키는 말을 '지금 출발해요'·'확인해 주세요'로 부드럽게 바꾸고, 띄어쓰기(알려 드려요)를 맞췄어요. 비밀번호·저장 공간 안내를 다른 앱과 같은 말로 맞추고, '내 데이터 백업'을 '내 기록 백업'으로 바꿨어요"]}, {"v": "v1.20", "d": "2026.11.13", "items": ["✍️ 첫 화면 아래에 '직접 입력' 버튼이 늘 있어요. 항공권을 넣은 뒤에도 바로 다음 항공편을 넣을 수 있어요", "📅 직접 입력할 때 날짜가 미리 채워져 있지 않아요. 날짜를 꼭 골라 주세요", "⚠️ 도착 시각이 출발보다 일러서 비행시간이 아주 길어지면(예: 22시간) 저장 전에 한 번 더 물어봐요", "🗂 항공권을 여러 개 넣어도 첫 화면에는 가장 가까운 여행이 나와요. 방금 넣은 여행은 알림의 '보기'로 바로 볼 수 있어요", "🛫 오늘 이미 출발한 여행은 첫 화면과 목록 모두 '여행 중'으로 같게 보여요. 지난 여행에는 공항 이동·실시간 안내를 보여 주지 않아요", "🔎 찾는 중에는 찾은 개수만 보여 주고, '지난 여행 모두 지우기'는 숨겨요", "🔒 백업 비밀번호는 8글자 이상으로 바뀌었어요. 숫자만 쓰면 한 번 더 알려 드려요. 전에 만든 백업은 그대로 열려요", "🛡 보안: 앱 밖으로 여는 주소를 지도·플레이 스토어·이 앱 저장소·정부 입국 사이트로 더 좁혔어요", "앱 저장 공간이 가득 차서 저장하지 못하면 다시 알려 드려요. 정보 창 글이 단어 중간에서 끊기지 않게, '화면 밝기'는 '화면 색'으로 이름을 바꿨어요"]}, {"v": "v1.19", "d": "2026.11.13", "items": ["🔒 백업 비밀번호: 백업 파일에 예약번호·여권 만료일·탑승권 사진이 들어 있어서, 비밀번호(6글자 이상)를 넣으면 잠가서 저장해요", "🗂 내 항공권 목록을 날짜순으로, '다가오는 여행'과 '지난 여행'으로 나눠 보여요. 연도와 편명도 같이 나오고, 지난 여행은 한 번에 지울 수 있어요", "🔎 내 항공권 찾기: 편명·공항·도시·이름·예약번호로 찾아요 (여러 낱말을 띄어 쓰면 모두 들어간 것만)", "✍️ 직접 입력할 때 전에 넣은 편명이면 공항·시각·터미널을 저절로 채워요", "⚠️ 지난 날짜, 출발과 도착이 같은 공항, 출발보다 이른 도착 시각은 저장 전에 한 번 더 알려 드려요. 끝난 여행은 '지난 여행'으로 표시해요", "↩️ 항공권·구간을 지운 뒤 6초 안에 '되돌리기'를 누르면 원래대로 돌아와요", "🔠 글자 크기(보통·크게·아주 크게)와 화면 밝기(폰 설정대로·밝게·어둡게)를 '내 항공권' 아래에서 골라요", "📶 아이폰 웹앱을 한 번 열면 공항·비행기 안처럼 인터넷이 없어도 열려요", "💾 폰 저장 공간이 부족해 저장하지 못하면 알려 드려요", "🛡 보안: 바깥 글꼴(구글)을 쓰지 않고, 앱 화면이 정해 둔 곳에만 연결해요. 폰 자동 백업에서 항공권 기록을 빼고, 바깥 링크는 안전한 주소만 열어요", "작은 버튼(고치기·실시간 운항·예시 닫기·버전)을 누르기 쉽게 키우고, 흐린 회색 글자를 더 진하게 했어요"]}, {"v": "v1.18", "d": "2026.11.12", "items": ["📱 아이폰에서도 쓸 수 있어요: 다운로드 페이지의 '아이폰·웹에서 열기'로 열고 홈 화면에 추가하면 돼요", "🇪🇺 유럽 ETIAS 안내를 최신으로: 아직 시행 전이고 시작 날짜가 정해지지 않았어요"]}, {"v": "v1.17", "d": "2026.11.08", "items": ["🕐 시차·현지 시간: 현지 시각과 한국 시각을 나란히, 시차 적응 팁과 비행기에서 잘지 말지, 한국 가족에게 연락하기 좋은 시간", "📝 공항 메모: 라운지·흡연실·약국 위치를 공항마다 적어 두면 다음 여행과 환승 안내에도 그대로", "🔌 입국 준비의 멀티 어댑터에 나라별 콘센트 모양과 전압(일본 100V 등)을 같이 알려 드려요", "🗣️ 이음으로 그 나라 말 준비: 버튼 한 번에 번역기 이음이 다음 여행 나라 말로 열려요"]}, {"v": "v1.16", "d": "2026.11.05", "items": ["보안 강화: 앱 화면이 허락된 곳 말고는 스크립트를 불러오지 못하게 막고, 폰의 다른 파일을 읽지 못하게 하고, 업데이트 파일은 이 앱 저장소 주소에서만 받아요", "알림 보안: 다른 앱이 Aero 이름으로 가짜 알림을 띄우지 못하게 막았어요"]}, {"v": "v1.15", "d": "2026.11.05", "items": ["입국 준비에 「내 짐」: 충전기·상비약 같은 준비물을 한 번 넣으면 다음 여행에도 그대로, 자주 쓰는 준비물은 눌러서 바로 추가", "출발 전날 밤 9시 알림에 남은 준비물 개수도 알려 드려요"]}, {"v": "v1.14", "d": "2026.11.05", "items": ["귀국 준비에 면세 한도 계산기: 산 물건 금액을 넣으면 1인 $800을 넘는지 바로 알려 드려요", "왼쪽 아래 버전 → 내 기록 백업: 기록을 파일로 저장했다가 새 폰에서 불러오기"]}, {"v": "v1.13", "d": "2026.11.01", "items": ["오는 편(한국 도착)에도 '귀국 준비' 체크리스트: 면세 한도, 세관 신고, Q-CODE, 반입 금지 식품"]}, {"v": "v1.12", "d": "2026.11.01", "items": ["환승 시간이 짧으면 빨간 경고와 함께, 다음 편을 놓쳤을 때 할 일을 알려 드려요", "귀국편까지 넣으면 한 여행으로 묶여 날짜별 전체 일정(몇 박 며칠, 어디서 몇 박)을 보여 드려요"]}, {"v": "v1.11", "d": "2026.11.01", "items": ["구간마다 탑승권을 따로 찍거나 직접 넣어도, 이어지는 환승편은 한 여정으로 묶여 환승 안내가 나와요", "작은 화면에서 아래 버튼 글자가 두 줄로 깨지지 않게 고쳤어요"]}, {"v": "v1.10", "d": "2026.11.01", "items": ["보안: 앱 안에서는 바깥 스크립트를 불러오는 길을 완전히 막았어요"]}, {"v": "v1.9", "d": "2026.11.01", "items": ["왼쪽 아래 버전을 누르면 앱 정보·업데이트 내용·개인정보를 볼 수 있어요", "새 버전이 나오면 버전 글씨가 노란색으로 바뀌어요"]}, {"v": "v1.8", "d": "2026.11.01", "items": ["쓰이지 않던 AI 연결 코드를 완전히 지웠어요", "처음 설치하면 빈 화면에서 시작해요"]}, {"v": "v1.7", "d": "2026.11.01", "items": ["알림 숫자는 내가 넣은 항공권만 세요", "예시는 '예시로 둘러보기'에서만 보이고 저장되지 않아요"]}, {"v": "v1.6", "d": "2026.11.01", "items": ["항공권 사진·캡처·PDF를 폰 안에서 읽어요 (탑승권 바코드 + 글자 인식)", "공항으로 나갈 시각과 출발 알림 3번", "홈 화면 위젯, 휴대폰 알람 맞추기", "탑승권 크게 보기, 일행 탑승권 묶기"]}], "privacy": "항공권 사진과 정보는 이 폰에만 저장돼요. 바코드·글자 인식은 폰 안에서 해요. 인터넷은 새 버전 확인·받기(GitHub), 도착지 날씨(Open-Meteo, 공항 위치만 보내요), 면세 계산기 환율(open.er-api.com), 인천공항 실시간 정보(직접 켰을 때만, 공공데이터포털에 편명만 보내요), 지도·길찾기를 열 때만 써요. 이름·예약번호·좌석은 어디에도 보내지 않아요. 안드로이드 앱의 Google 글자 인식 부품은 익명 사용 기록을 Google에 보낼 수 있어요(항공권 내용은 보내지 않아요).", "backup": {"keys": ["chalkak.v1"], "strip": {"chalkak.v1": ["icnKey"]}, "idb": [{"db": "chalkak", "store": "img"}], "bridge": "TicketNative"}, "version": "2.0.11"};
+window.APP_INFO={"name": "Aero", "repo": "mini-2026/aero", "mount": "#ver", "notes": [{"v": "current", "d": "2026.12.30", "items": ["🔎 항공권 글자를 더 정확하게 읽어요. '오후 2:30'은 14:30으로, '도쿄(NRT)'는 나리타로 저장돼요", "🛫 공항에 있을 때는 탑승 시각, 환승 중에는 다음 편, 비행 중에는 도착 시각이 첫 화면 맨 위에 나와요", "🔁 1박 2일·당일 여행의 오는 편을 환승으로 보던 문제를 고쳤어요. 오는 편 알림도 와요", "🚨 인천공항 정보에 결항이 뜨면 크게 알려 드리고, 자정을 넘긴 지연도 날짜까지 맞게 계산해요", "🇺🇸 미국처럼 입국 심사를 받고 갈아타는 곳은 심사·짐 순서와 넉넉한 시간을 알려 드려요", "🛂 중국 무비자 기한을 2028년 말로 바꿨어요", "🔘 정보 창에 새 버전 확인 버튼이 안 보이던 문제, 큰 글자에서 창 제목이 잘리던 문제를 고쳤어요"]}, {"v": "v2.0.11", "d": "2026.12.27", "items": ["📱 화면이 꺼진 사이 휴대폰이 앱을 정리해도 앱이 꺼지지 않고 다시 열려요"]}, {"v": "v2.0.10", "d": "2026.12.27", "items": ["🔠 글자 크기를 '아주 크게'로 하면 앱 이름이 가려지고 아래 버튼이 잘리던 문제를 고쳤어요", "🔘 백업을 불러올 때 확인 창의 노란 버튼을 안전한 '돌아가기'로 바꿨어요. 기록이 바뀌는 '불러오기'는 빨간 글씨예요"]}, {"v": "v2.0.9", "d": "2026.12.27", "items": ["🔠 글자 크기를 '아주 크게'로 하면 정보 창 '화면' 칸의 버튼이 잘리던 문제를 고쳤어요", "💾 정보 창을 보는 중에 백업 알림이 위에 겹쳐 뜨지 않아요"]}, {"v": "v2.0.8", "d": "2026.12.27", "items": ["🏷️ 왼쪽 아래 버전 표시를 작고 깔끔하게 바꿨어요. 앞 두 자리만 보이고, 누르면 전체 번호와 업데이트 내용이 나와요", "🟡 새 버전이 나오면 버전 글씨가 노랗고 굵게 바뀌어요"]}, {"v": "v2.0.7", "d": "2026.12.24", "items": ["📖 정보 창의 지난 업데이트 내용을 접어 뒀어요 — '지난 업데이트 보기'를 누르면 펼쳐져요"]}, {"v": "v2.0.6", "d": "2026.12.23", "items": ["🔠 글자 크기를 '크게'·'아주 크게'로 해도 왼쪽 아래 버전 표시는 그대로예요"]}, {"v": "v2.0.5", "d": "2026.12.23", "items": ["🔧 정보 창을 열면 백업 알림 줄이 위에 겹쳐 보이던 것을 고쳤어요"]}, {"v": "2.0.4", "d": "2026.12.23", "items": ["🔢 버전 표시를 아래 버튼 줄 위로 옮겼어요 — '직접 입력·캡처·PDF·항공권 찍기' 버튼이 더 넓어졌어요"]}, {"v": "2.0.3", "d": "2026.12.23", "items": ["💾 백업한 지 오래되면 화면 위에 한 줄로 알려 드리고, 정보 창에서 마지막 백업 날짜를 볼 수 있어요"]}, {"v": "2.0.2", "d": "2026.12.23", "items": ["📝 웹에서 '다음부터 묻지 않기' 설정이 다른 앱에까지 적용되던 문제를 고쳤어요"]}, {"v": "2.0.1", "d": "2026.12.23", "items": ["🐦 항공권이 없는 첫 화면과 '내 항공권'에 조종사 새 그림이 생겼어요"]}, {"v": "2.0.0", "d": "2026.12.21", "items": ["☀️ 화면이 어둡게 보이던 문제를 고쳤어요 — 업데이트하면 한 번 '밝게'로 맞춰요 (어둡게 쓰려면 정보 창 '화면'에서 다시 골라 주세요)", "🔢 버전 표시를 새 방식(2.0.0)으로 바꿨어요"]}, {"v": "1.43", "d": "2026.12.21", "items": ["🎨 화면 색·글자 크기를 왼쪽 아래 버전을 누르면 나오는 정보 창의 '화면' 칸으로 옮겼어요 (모든 앱 같은 자리)", "☀️ 화면 색 기본값을 '밝게'로 바꿨어요"]}, {"v": "1.42", "d": "2026.12.21", "items": ["🔄 웹페이지 정보 창도 앱처럼 '지금 쓰는 버전이 최신이에요'와 새 버전 확인 버튼이 보여요"]}, {"v": "1.41", "d": "2026.12.13", "items": ["🔄 정보 창의 '새 버전 확인'을 동그란 아이콘 버튼으로 바꾸고, 버튼을 누르기 쉽게 했어요"]}, {"v": "1.40", "d": "2026.12.13", "items": ["🎨 왼쪽 아래 버전 표시를 모든 앱과 같은 모양·크기로 맞췄어요. 새 버전이 있으면 연노랑으로 바뀌어요", "🗂️ 버전을 누르면 나오는 정보 창을 모든 앱과 같은 카드 모양으로 바꿨어요", "✨ 업데이트 버튼을 작게 줄이고 이름을 '업데이트'로 짧게 바꿨어요"]}, {"v": "v1.39", "d": "2026.12.13", "items": ["🔔 새 버전 알림 창을 없앴어요. 새 버전이 나오면 왼쪽 아래 버전 표시가 진한 노란색으로 바뀌어요 — 눌러서 받으면 돼요"]}, {"v": "v1.38", "d": "2026.12.13", "items": ["🔔 새 버전 확인이 안 됐을 때 '최신이에요'로 잘못 보이던 문제를 고쳤어요. 이제 30분마다 새 버전을 확인해요"]}, {"v": "v1.37", "d": "2026.12.11", "items": ["🛂 중국·몽골 무비자는 2026년 12월 31일까지예요. 그 뒤에 도착하는 여행이면 입국 준비에 '연장됐는지 확인해 주세요'를 함께 보여 드려요"]}, {"v": "1.36", "d": "2026.12.08", "items": ["🔒 휴대폰 보안 검사(Play 프로텍트)에 걸리지 않도록 앱 안에서 바로 설치하는 기능을 뺐어요. 새 버전은 [업데이트 받기]를 누르면 브라우저에서 받아져요. 받은 파일을 열어 설치하면 돼요"]}, {"v": "v1.35", "d": "2026.12.04", "items": ["✏️ 백업 비밀번호가 틀렸을 때 어떻게 하면 되는지 같이 알려 드려요"]}, {"v": "v1.34", "d": "2026.12.03", "items": ["🔒 화면에 몰래 끼워 넣은 코드가 실행되지 않게 한 번 더 막았어요", "🚕 택시 앱 열기는 정해 둔 택시 앱만 열 수 있게 했어요"]}, {"v": "v1.33", "d": "2026.12.03", "items": ["⏰ 휴대폰 알람은 나가기 하루 전부터 맞추고, 이 폰 시각으로 알려 드려요 (며칠 전 눌러서 엉뚱한 날 울리던 문제)", "✈️ 항공편 고치기 창에 다른 항공편에서 적던 좌석이 들어가지 않아요", "🎨 새 버전 알림 글씨를 밝은 화면에서도 잘 보이게 했어요", "✏️ 안내 문구를 다듬었어요"]}, {"v": "v1.32", "d": "2026.11.28", "items": ["🔢 왼쪽 아래와 앱 정보에 예전 버전(v1.28)이 보이던 것을 고쳤어요"]}, {"v": "v1.31", "d": "2026.11.27", "items": ["👓 글자를 크게 해도 출발 시계가 화면에 맞게 보여요", "🔔 알림이 창의 버튼을 가리지 않아요"]}, {"v": "v1.30", "d": "2026.11.26", "items": ["🔤 면세 한도 계산기의 '달러'를 $로 바꿨어요", "✏️ 편명·터미널·좌석 칸에 너무 긴 글이 들어가지 않게 했어요", "✏️ 저장한 뒤에는 '적던 글이 남아 있어요' 알림이 다시 뜨지 않아요"]}, {"v": "v1.29", "d": "2026.11.26", "items": ["🔤 '이심(eSIM)'을 'eSIM'으로 간단히 바꿨어요"]}, {"v": "v1.28", "d": "2026.11.26", "items": ["⬇️ 새 버전을 앱 안에서 바로 받아요. 왼쪽 아래 버전을 누르고 '업데이트 받기'를 누르면 받는 정도(%)가 보이고, 다 받으면 설치 화면이 열려요. 받은 파일은 앱을 다시 열 때 저절로 지워져요", "🔒 받은 파일이 Aero에서 만든 진짜 새 버전인지 확인한 뒤에만 설치해요", "✏️ 공항 메모·내 짐·면세 계산기에 넣은 것을 누르면 그 자리에서 바로 고칠 수 있어요. 고친 뒤 6초 안에 '되돌리기'를 누르면 원래대로 돌아와요", "💾 백업 파일이 너무 크면(20MB 넘음) 그냥 멈추지 않고 파일 크기와 함께 알려 드려요. 너무 커서 불러올 수 없는 백업은 만들기 전에 알려 드려요", "🔢 왼쪽 아래 버전이 v1.26으로 잘못 보이던 문제를 고쳤어요"]}, {"v": "v1.27", "d": "2026.11.26", "items": ["↩️ '이 구간 지우기' 뒤 '되돌리기'를 누르면 구간이 제대로 돌아와요. 메모·내 짐·면세 계산기 물건을 지울 때도 6초 안에 되돌릴 수 있고, '모두 지우기'는 한 번 더 눌러야 지워져요", "🎫 탑승권 보기에서 잘못 찍은 탑승권만 따로 지울 수 있어요", "✏️ 항공편 날짜·편명을 고쳐도 '공항까지 이동' 같은 설정과 탑승권이 그대로 남아요", "🛡 망가진 백업 파일을 불러와도 앱이 하얀 화면으로 멈추지 않아요. 인천공항 인증키는 백업 파일에 넣지 않아요", "📱 아이폰(웹)에서도 PDF와 탑승권 바코드를 읽을 수 있게 고쳤어요", "🔠 작은 글씨와 버튼을 키워서 더 잘 보이고 누르기 쉬워졌어요", "적던 창을 Esc 키로 닫을 때도 저장할지 물어봐요. 항공권이 많아도 '내 항공권'이 빨리 열려요. 지난 여행에는 택시 카드·알림 버튼을 숨겨요"]}, {"v": "v1.26", "d": "2026.11.20", "items": ["📝 적던 글 지키기: 글을 적다가 앱이 꺼져도 사라지지 않아요. 다시 열어 같은 칸을 열면 적던 글이 그대로 이어져요 (필요 없으면 '버리기'를 눌러 주세요)"]}, {"v": "v1.25", "d": "2026.11.20", "items": ["💾 '저장할까요?' 창에서 '다음부터 묻지 않고 바로 저장'을 누르면, 다음부터는 닫을 때 묻지 않고 저장해요. 저장한 뒤 뜨는 '다시 묻기'를 누르면 다시 물어봐요"]}, {"v": "v1.24", "d": "2026.11.20", "items": ["💾 글을 적던 창을 × 나 뒤로 가기로 닫으면 '저장할까요?'라고 물어봐요. '저장'·'저장 안 함'·'계속 적기' 중에 골라 주세요"]}, {"v": "v1.23", "d": "2026.11.20", "items": ["✋ 글을 적던 창의 바깥을 실수로 눌러도 창이 닫히지 않아요. 적던 내용이 사라지지 않게 '입력한 내용이 있어요'라고 알려 드려요. 닫으려면 × 버튼을 눌러 주세요"]}, {"v": "v1.22", "d": "2026.11.20", "items": ["💬 창이 열려 있을 때는 알림이 화면 위쪽에 떠서 창의 버튼을 가리지 않아요"]}, {"v": "v1.21", "d": "2026.11.15", "items": ["✏️ 문구 다듬기: '지금 출발하세요'·'확인하세요'처럼 시키는 말을 '지금 출발해요'·'확인해 주세요'로 부드럽게 바꾸고, 띄어쓰기(알려 드려요)를 맞췄어요. 비밀번호·저장 공간 안내를 다른 앱과 같은 말로 맞추고, '내 데이터 백업'을 '내 기록 백업'으로 바꿨어요"]}, {"v": "v1.20", "d": "2026.11.13", "items": ["✍️ 첫 화면 아래에 '직접 입력' 버튼이 늘 있어요. 항공권을 넣은 뒤에도 바로 다음 항공편을 넣을 수 있어요", "📅 직접 입력할 때 날짜가 미리 채워져 있지 않아요. 날짜를 꼭 골라 주세요", "⚠️ 도착 시각이 출발보다 일러서 비행시간이 아주 길어지면(예: 22시간) 저장 전에 한 번 더 물어봐요", "🗂 항공권을 여러 개 넣어도 첫 화면에는 가장 가까운 여행이 나와요. 방금 넣은 여행은 알림의 '보기'로 바로 볼 수 있어요", "🛫 오늘 이미 출발한 여행은 첫 화면과 목록 모두 '여행 중'으로 같게 보여요. 지난 여행에는 공항 이동·실시간 안내를 보여 주지 않아요", "🔎 찾는 중에는 찾은 개수만 보여 주고, '지난 여행 모두 지우기'는 숨겨요", "🔒 백업 비밀번호는 8글자 이상으로 바뀌었어요. 숫자만 쓰면 한 번 더 알려 드려요. 전에 만든 백업은 그대로 열려요", "🛡 보안: 앱 밖으로 여는 주소를 지도·플레이 스토어·이 앱 저장소·정부 입국 사이트로 더 좁혔어요", "앱 저장 공간이 가득 차서 저장하지 못하면 다시 알려 드려요. 정보 창 글이 단어 중간에서 끊기지 않게, '화면 밝기'는 '화면 색'으로 이름을 바꿨어요"]}, {"v": "v1.19", "d": "2026.11.13", "items": ["🔒 백업 비밀번호: 백업 파일에 예약번호·여권 만료일·탑승권 사진이 들어 있어서, 비밀번호(6글자 이상)를 넣으면 잠가서 저장해요", "🗂 내 항공권 목록을 날짜순으로, '다가오는 여행'과 '지난 여행'으로 나눠 보여요. 연도와 편명도 같이 나오고, 지난 여행은 한 번에 지울 수 있어요", "🔎 내 항공권 찾기: 편명·공항·도시·이름·예약번호로 찾아요 (여러 낱말을 띄어 쓰면 모두 들어간 것만)", "✍️ 직접 입력할 때 전에 넣은 편명이면 공항·시각·터미널을 저절로 채워요", "⚠️ 지난 날짜, 출발과 도착이 같은 공항, 출발보다 이른 도착 시각은 저장 전에 한 번 더 알려 드려요. 끝난 여행은 '지난 여행'으로 표시해요", "↩️ 항공권·구간을 지운 뒤 6초 안에 '되돌리기'를 누르면 원래대로 돌아와요", "🔠 글자 크기(보통·크게·아주 크게)와 화면 밝기(폰 설정대로·밝게·어둡게)를 '내 항공권' 아래에서 골라요", "📶 아이폰 웹앱을 한 번 열면 공항·비행기 안처럼 인터넷이 없어도 열려요", "💾 폰 저장 공간이 부족해 저장하지 못하면 알려 드려요", "🛡 보안: 바깥 글꼴(구글)을 쓰지 않고, 앱 화면이 정해 둔 곳에만 연결해요. 폰 자동 백업에서 항공권 기록을 빼고, 바깥 링크는 안전한 주소만 열어요", "작은 버튼(고치기·실시간 운항·예시 닫기·버전)을 누르기 쉽게 키우고, 흐린 회색 글자를 더 진하게 했어요"]}, {"v": "v1.18", "d": "2026.11.12", "items": ["📱 아이폰에서도 쓸 수 있어요: 다운로드 페이지의 '아이폰·웹에서 열기'로 열고 홈 화면에 추가하면 돼요", "🇪🇺 유럽 ETIAS 안내를 최신으로: 아직 시행 전이고 시작 날짜가 정해지지 않았어요"]}, {"v": "v1.17", "d": "2026.11.08", "items": ["🕐 시차·현지 시간: 현지 시각과 한국 시각을 나란히, 시차 적응 팁과 비행기에서 잘지 말지, 한국 가족에게 연락하기 좋은 시간", "📝 공항 메모: 라운지·흡연실·약국 위치를 공항마다 적어 두면 다음 여행과 환승 안내에도 그대로", "🔌 입국 준비의 멀티 어댑터에 나라별 콘센트 모양과 전압(일본 100V 등)을 같이 알려 드려요", "🗣️ 이음으로 그 나라 말 준비: 버튼 한 번에 번역기 이음이 다음 여행 나라 말로 열려요"]}, {"v": "v1.16", "d": "2026.11.05", "items": ["보안 강화: 앱 화면이 허락된 곳 말고는 스크립트를 불러오지 못하게 막고, 폰의 다른 파일을 읽지 못하게 하고, 업데이트 파일은 이 앱 저장소 주소에서만 받아요", "알림 보안: 다른 앱이 Aero 이름으로 가짜 알림을 띄우지 못하게 막았어요"]}, {"v": "v1.15", "d": "2026.11.05", "items": ["입국 준비에 「내 짐」: 충전기·상비약 같은 준비물을 한 번 넣으면 다음 여행에도 그대로, 자주 쓰는 준비물은 눌러서 바로 추가", "출발 전날 밤 9시 알림에 남은 준비물 개수도 알려 드려요"]}, {"v": "v1.14", "d": "2026.11.05", "items": ["귀국 준비에 면세 한도 계산기: 산 물건 금액을 넣으면 1인 $800을 넘는지 바로 알려 드려요", "왼쪽 아래 버전 → 내 기록 백업: 기록을 파일로 저장했다가 새 폰에서 불러오기"]}, {"v": "v1.13", "d": "2026.11.01", "items": ["오는 편(한국 도착)에도 '귀국 준비' 체크리스트: 면세 한도, 세관 신고, Q-CODE, 반입 금지 식품"]}, {"v": "v1.12", "d": "2026.11.01", "items": ["환승 시간이 짧으면 빨간 경고와 함께, 다음 편을 놓쳤을 때 할 일을 알려 드려요", "귀국편까지 넣으면 한 여행으로 묶여 날짜별 전체 일정(몇 박 며칠, 어디서 몇 박)을 보여 드려요"]}, {"v": "v1.11", "d": "2026.11.01", "items": ["구간마다 탑승권을 따로 찍거나 직접 넣어도, 이어지는 환승편은 한 여정으로 묶여 환승 안내가 나와요", "작은 화면에서 아래 버튼 글자가 두 줄로 깨지지 않게 고쳤어요"]}, {"v": "v1.10", "d": "2026.11.01", "items": ["보안: 앱 안에서는 바깥 스크립트를 불러오는 길을 완전히 막았어요"]}, {"v": "v1.9", "d": "2026.11.01", "items": ["왼쪽 아래 버전을 누르면 앱 정보·업데이트 내용·개인정보를 볼 수 있어요", "새 버전이 나오면 버전 글씨가 노란색으로 바뀌어요"]}, {"v": "v1.8", "d": "2026.11.01", "items": ["쓰이지 않던 AI 연결 코드를 완전히 지웠어요", "처음 설치하면 빈 화면에서 시작해요"]}, {"v": "v1.7", "d": "2026.11.01", "items": ["알림 숫자는 내가 넣은 항공권만 세요", "예시는 '예시로 둘러보기'에서만 보이고 저장되지 않아요"]}, {"v": "v1.6", "d": "2026.11.01", "items": ["항공권 사진·캡처·PDF를 폰 안에서 읽어요 (탑승권 바코드 + 글자 인식)", "공항으로 나갈 시각과 출발 알림 3번", "홈 화면 위젯, 휴대폰 알람 맞추기", "탑승권 크게 보기, 일행 탑승권 묶기"]}], "privacy": "항공권 사진과 정보는 이 폰에만 저장돼요. 바코드·글자 인식은 폰 안에서 해요. 인터넷은 새 버전 확인·받기(GitHub), 도착지 날씨(Open-Meteo, 공항 위치만 보내요), 면세 계산기 환율(open.er-api.com), 인천공항 실시간 정보(직접 켰을 때만, 공공데이터포털에 편명만 보내요), 지도·길찾기를 열 때만 써요. 이름·예약번호·좌석은 어디에도 보내지 않아요. 안드로이드 앱의 Google 글자 인식 부품은 익명 사용 기록을 Google에 보낼 수 있어요(항공권 내용은 보내지 않아요).", "backup": {"keys": ["chalkak.v1"], "strip": {"chalkak.v1": ["icnKey"]}, "idb": [{"db": "chalkak", "store": "img"}], "bridge": "TicketNative"}, "version": "2.0.12"};
 window.APP_INFO.online=!!window.TicketNative;window.APP_INFO.web=!window.TicketNative&&location.protocol==='https:';
 window.APP_INFO.version=APP_VERSION;   // 버전은 APP_VERSION 한 곳에서만 정해요
 </script>
@@ -2366,7 +2502,7 @@ window.APP_INFO.version=APP_VERSION;   // 버전은 APP_VERSION 한 곳에서만
   'use strict';
   var C = window.APP_INFO;
   if (!C || window.AppInfo) return;
-  var ON = !!(ON || C.web); /* 웹페이지에서도 새 버전 확인(가늠과 같게) */
+  var ON = !!(C.online || C.web); /* 웹페이지에서도 새 버전 확인(가늠과 같게) */
   var KEY = 'appinfo.' + C.repo;
   var norm = function (v) { v = String(v == null ? '' : v).trim().replace(/^v/i, ''); return /^\d+$/.test(v) ? '1.' + v : v; };
   var cmp = function (a, b) {
@@ -2635,7 +2771,7 @@ window.APP_INFO.version=APP_VERSION;   // 버전은 APP_VERSION 한 곳에서만
     /* 망가졌거나 빈 백업은 받지 않음 */
     var k0 = (B.keys || []).filter(function (k) { return k.slice(-1) !== '*'; })[0], main = null;
     if (k0 && o.ls[k0] != null) { try { main = JSON.parse(o.ls[k0]); } catch (e) { main = null; } if (!main || typeof main !== 'object') { bkSet('백업 파일 안의 기록이 망가졌어요. 다른 백업 파일을 골라 주세요. 지금 기록은 그대로예요.'); return; } }
-    o.cnt = main && Array.isArray(main.trips) ? '항공권 ' + main.trips.length + '개' : '';
+    o.cnt = main ? (Array.isArray(main.trips) ? '항공권 ' + main.trips.length + '개' : '') : (k0 ? '기록 없음 (불러오면 지금 기록이 모두 비워져요)' : '');
     bk.pending = o; bkSet('');
   }
   function bkUnlock() {
@@ -2688,7 +2824,7 @@ window.APP_INFO.version=APP_VERSION;   // 버전은 APP_VERSION 한 곳에서만
   function bakClose() { if (bakHost) { try { bakHost.remove(); } catch (e) { /* 무시 */ } bakHost = null; } }
   function bakShow() {
     if (bakHost || !B || !document.body) return;
-    if (isOpen) { setTimeout(bakShow, 4000); return; } // 정보 창이 열려 있으면 닫은 뒤에 보여 준다 (겹쳐 보임, 12/27)
+    if (isOpen || document.querySelector('#layer > *, #toast:not([hidden])')) { setTimeout(bakShow, 4000); return; } // 정보 창이 열려 있으면 닫은 뒤에 보여 준다 (겹쳐 보임, 12/27)
     var d = bakDays();
     if (d >= 0 && d < BAK_OLD) return;
     if (Date.now() - bakNum(BAK_ID + ':snz') < BAK_HUSH * 864e5) return;
@@ -2696,7 +2832,7 @@ window.APP_INFO.version=APP_VERSION;   // 버전은 APP_VERSION 한 곳에서만
     bakHost = document.createElement('div');
     bakHost.style.cssText = 'position:fixed;left:0;right:0;top:calc(8px + env(safe-area-inset-top,0px));z-index:2147482000;pointer-events:none';
     document.body.appendChild(bakHost);
-    var sr = bakHost.attachShadow ? bakHost.attachShadow({ mode: 'open' }) : bakHost;
+    bakHost.className = 'bak-host'; var sr = bakHost.attachShadow ? bakHost.attachShadow({ mode: 'open' }) : bakHost;
     sr.innerHTML = '<style>:host{all:initial}' +
       '.b{font:15px/1.5 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;display:flex;align-items:center;gap:10px;' +
       'margin:0 10px;padding:12px 14px;border-radius:16px;background:#fffdf2;border:1px solid #F5B400;' +
